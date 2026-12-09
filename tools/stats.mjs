@@ -8,7 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parsePo, isTranslated } from './po.mjs';
 
-/** Per language: { code, native, status, total, translated, fuzzy, percent, maintainers }. */
+/** Per language: { code, native, status, fallback, total, translated, fuzzy, ai (fuzzy AI drafts), percent, maintainers }. */
 export function collectStats(root) {
   const j = JSON.parse(fs.readFileSync(path.join(root, 'languages.json'), 'utf8'));
   const potPath = path.join(root, 'source', 'reachy.pot');
@@ -21,8 +21,10 @@ export function collectStats(root) {
     if (fs.existsSync(file)) entries = parsePo(fs.readFileSync(file, 'utf8')).entries.filter((e) => !e.obsolete && (!sourceIds || sourceIds.has(e.msgctxt)));
     const total = sourceIds ? sourceIds.size : entries.length;
     const translated = entries.filter(isTranslated).length;
-    const fuzzy = entries.filter((e) => e.flags.includes('fuzzy') && e.msgstr.some((s) => s)).length;
-    return { code: l.code, native: l.native, status: l.status, total, translated, fuzzy,
+    const fuzzyEntries = entries.filter((e) => e.flags.includes('fuzzy') && e.msgstr.some((s) => s));
+    const fuzzy = fuzzyEntries.length;
+    const ai = fuzzyEntries.filter((e) => e.comments.some((c) => c.startsWith('ai'))).length;
+    return { code: l.code, native: l.native, status: l.status, fallback: l.fallback === 'ai' ? 'ai' : 'english', total, translated, fuzzy, ai,
       percent: total ? Math.floor((translated / total) * 100) : 0, maintainers: l.maintainers };
   });
 }
@@ -30,10 +32,10 @@ export function collectStats(root) {
 export function renderTable(rows) {
   const who = (m) => (m.length ? m.map((u) => `[@${u}](https://github.com/${u})`).join(', ') : '*looking for a maintainer*');
   const lines = [
-    '| Language | Code | Status | Translated | Needs review | Maintainers |',
-    '|---|---|---|---|---|---|',
-    '| English (source) | `en` | live | — | — | Reachy team |',
-    ...rows.map((r) => `| ${r.native} | \`${r.code}\` | ${r.status} | ${r.total ? `${r.percent} % (${r.translated} / ${r.total})` : '—'} | ${r.total ? r.fuzzy : '—'} | ${who(r.maintainers)} |`),
+    '| Language | Code | Status | Checked | Needs review | Not checked yet shows | Maintainers |',
+    '|---|---|---|---|---|---|---|',
+    '| English (source) | `en` | live | — | — | — | Reachy team |',
+    ...rows.map((r) => `| ${r.native} | \`${r.code}\` | ${r.status} | ${r.total ? `${r.percent} % (${r.translated} / ${r.total})` : '—'} | ${r.total ? `${r.fuzzy}${r.ai ? ` (${r.ai} AI)` : ''}` : '—'} | ${r.fallback === 'ai' ? 'AI draft' : 'English'} | ${who(r.maintainers)} |`),
   ];
   return lines.join('\n');
 }

@@ -1,5 +1,5 @@
 // Minimal, dependency-free reader and writer for gettext .po / .pot files, enough for Reachy's checks and statistics.
-// Supports: header, comments (#. #: #, #|), msgctxt, msgid, msgid_plural, msgstr, msgstr[n], multi-line strings,
+// Supports: header, comments (# #. #: #, #|), msgctxt, msgid, msgid_plural, msgstr, msgstr[n], multi-line strings,
 // obsolete entries (#~). Every entry remembers the line it starts on, for error messages.
 
 const UNESCAPE = { n: '\n', t: '\t', r: '\r', '"': '"', '\\': '\\', a: '\x07', b: '\b', f: '\f', v: '\v' };
@@ -29,7 +29,7 @@ export function quote(s) {
 }
 
 function newEntry(line) {
-  return { line, extracted: [], references: [], flags: [], previous: [], obsolete: false,
+  return { line, comments: [], extracted: [], references: [], flags: [], previous: [], obsolete: false,
     msgctxt: undefined, msgid: undefined, msgid_plural: undefined, msgstr: [] };
 }
 
@@ -75,6 +75,7 @@ export function parsePo(text) {
       else if (kind === ':') cur.references.push(...rest.split(/\s+/).filter(Boolean));
       else if (kind === ',') cur.flags.push(...rest.split(',').map((s) => s.trim()).filter(Boolean));
       else if (kind === '|') cur.previous.push(rest);
+      else if (kind === ' ' || kind === undefined) cur.comments.push(rest);   // translator comment; "# ai: …" marks an AI draft
       continue;
     }
     if (!cur) cur = newEntry(n);

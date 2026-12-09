@@ -37,6 +37,7 @@ msgstr "Язык"
 | `msgid` | The English | **Never** |
 | `msgstr` | Your translation | **Yes, only this** |
 | `#, fuzzy` | "Needs review": a draft, or the English changed | Delete it once you've checked the translation |
+| `# ai: …` | The draft was made by machine translation | Delete it together with `#, fuzzy` once you've checked it |
 
 Texts with a number have one line per plural form, for example `msgstr[0]`, `msgstr[1]`, `msgstr[2]` in Russian. See
 [Plurals](docs/translation-guide.md#plurals).
@@ -65,7 +66,7 @@ Good for small fixes, with nothing to install.
 1. Open `languages/<your-code>/reachy.po` on GitHub.
 2. Press **Ctrl+F / ⌘F** in the browser to find the text you want to fix.
 3. Click the **pencil** (Edit). GitHub forks the repository for you.
-4. Change only the `msgstr "…"` lines. If the entry has a `#, fuzzy` line and you've checked it, delete that line.
+4. Change only the `msgstr "…"` lines. If the entry has a `#, fuzzy` line (and a `# ai: …` line) and you've checked it, delete those lines.
 5. **Commit changes…** → choose **Create a new branch** → **Propose changes** → **Create pull request**.
 
 ## Option C: the command line
@@ -114,12 +115,12 @@ Every pull request runs `node tools/check.mjs`. A ❌ blocks the merge; a ⚠️
    deletion and messages between people ([the list](tools/sensitive.json)). The **Sensitive texts** check waits for both.
 3. The reviewer may suggest changes right in the pull request. Accept the suggestion or reply.
 4. A **repository owner** gives the final approval and merges. Only owners can merge.
-5. After the merge, your texts are in the **Reachy test app the next morning** and in the **next store release** for
-   everyone. Your name goes into [CREDITS.md](CREDITS.md).
+5. After the merge, your texts are in the **next Reachy test build** and in the **next store release** for
+   everyone (a store release is refused while merged translations are missing from it). Your name goes into [CREDITS.md](CREDITS.md).
 
 ## Rules that keep the app working
 
-- Change only `msgstr` lines and `#, fuzzy` flags. Never `msgctxt`, `msgid`, `msgid_plural` or the `#.` / `#:` comments.
+- Change only `msgstr` lines, `#, fuzzy` flags and `# ai: …` lines. Never `msgctxt`, `msgid`, `msgid_plural` or the `#.` / `#:` comments.
 - Don't add or remove entries. The core team updates the list of texts from the app.
 - Keep every `{placeholder}` exactly as written. You may move it within the sentence.
 - Don't translate brand and official names (see the [guide](docs/translation-guide.md#never-translate)).
