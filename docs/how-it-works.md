@@ -8,7 +8,7 @@ flowchart LR
   B -->|merged into| C[languages/&lt;code&gt;/reachy.po]
   C -->|pull request| D{Checks<br/>+ native review}
   D -->|merge| E[main]
-  E -->|nightly import| F[Reachy test app<br/>next morning]
+  E -->|pulled by the team| F[next Reachy<br/>test build]
   F -->|next store release| G[App Store /<br/>Google Play]
 ```
 
@@ -16,11 +16,14 @@ flowchart LR
 
 The Reachy team writes all English in the app. When features are released, the core team exports their texts to
 `source/reachy.pot` and merges the changes into every `languages/<code>/reachy.po`:
-- **new texts** appear empty;
-- **changed English** keeps your old translation but marks it **fuzzy** (needs review);
-- **removed texts** become obsolete (`#~` lines) and stay as a reference until the next clean-up.
+- **new texts** arrive as an **AI draft** (`#, fuzzy` + `# ai: …`), or empty when there is no draft yet;
+- **changed English** keeps your old translation but marks it **fuzzy** (needs review), with the old English on a `#|` line;
+- **removed texts** are removed.
 
 Only texts of features that are already public are exported.
+
+Files are standard **GNU gettext** `.po` / `.pot`: any gettext tool works on them (Poedit, Weblate, `msgfmt`, `msgmerge`),
+and every pull request is also checked by gettext's own `msgfmt -c` and `msgcmp`.
 
 ## 2. You translate
 
@@ -29,19 +32,25 @@ quality high. See [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## 3. Into the app
 
-Every night, Reachy's build system:
-1. takes the latest `main` of this repository;
+The Reachy team pulls this repository into the app (`npm run i18n:pull` in the app's code) whenever translations were
+merged, and **always before a store release**: a release is refused while newer translations are waiting here. The pull:
+1. takes the latest `main` of this repository (it only reads the text files; it never runs code from here);
 2. keeps only entries that are **translated, not fuzzy, still matching the current English, and valid**;
-3. builds the app's language files from them and runs the app's full test suite.
+3. builds the app's language files from them, and the app's full test suite checks the result.
 
-If everything is green, the **test app** gets the new texts the next morning. Everyone else gets them with the **next
+The next **test build** carries the new texts. Everyone else gets them with the **next
 release on the App Store and Google Play**. Every public version of the app is reviewed by Apple and Google first, so
 the app never downloads texts by itself.
 
-## The English fallback
+## When a text isn't checked yet: English or the AI draft
 
-For any single text that has no checked translation, the app shows the **English**. A language can go out while it's
-still 90 % done. People see a few English sentences, never a blank screen and never a wrong translation.
+For any single text that has no checked translation, `languages.json` decides per language (`"fallback"`):
+- `"english"`: the app shows the **English**. People see a few English sentences, never an unchecked translation.
+  This is the setting for every language with active volunteers.
+- `"ai"`: the app shows the **AI draft** where nobody has checked the text yet (still never a draft made for older English).
+  A plan B for languages nobody translates yet, so their speakers get their language rather than English.
+
+The **test app** always shows AI drafts, so testers can try a language before it's finished and report what's wrong.
 
 ## Statuses
 

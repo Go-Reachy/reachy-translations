@@ -56,6 +56,7 @@ export function checkRepo(root, opts = {}) {
       if (!Array.isArray(l.plurals) || !l.plurals.length) err(langFile, 0, `${where}: needs "plurals" (CLDR categories)`);
       else if (nplurals(l.pluralForms) !== l.plurals.length) err(langFile, 0, `${where}: pluralForms says ${nplurals(l.pluralForms)} forms, plurals lists ${l.plurals.length}`);
       if (!Array.isArray(l.maintainers) || !Array.isArray(l.reviewers)) err(langFile, 0, `${where}: needs "maintainers" and "reviewers" lists`);
+      if (l.fallback !== undefined && l.fallback !== 'english' && l.fallback !== 'ai') err(langFile, 0, `${where}: fallback must be "english" or "ai" (what the app shows for a text nobody checked yet)`);
     }
     langs = j.languages;
   } catch (e) {

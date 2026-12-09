@@ -90,11 +90,12 @@ shorten or add. These need two reviewers. When unsure, ask in the pull request.
 ## "Needs review" (fuzzy)
 
 An entry marked `#, fuzzy` (Poedit: **Needs work**) is not shown in the app yet. It's there because:
-- it's a **draft** (for example a suggestion we prepared to save you time), or
-- the **English changed** since it was translated.
+- it's an **AI draft**: a machine translation we prepared to save you time, marked with a `# ai: …` line above it, or
+- the **English changed** since it was translated: the old English is shown on a `#| msgid "…"` line.
 
-Check it against the current English, fix it if needed, and remove the flag. Never remove the flag without reading the
-text.
+Check it against the current English, fix it if needed, and remove the flag (and the `# ai: …` line). Never remove the
+flag without reading the text. Most texts start as AI drafts: checking them is the fastest way to bring a language to
+100 %.
 
 ## Machine translation
 

@@ -54,5 +54,20 @@ jobs:
           fi
           node base/tools/check.mjs "${args[@]}"
 
+      - name: GNU gettext's own check (msgfmt + msgcmp)
+        # A second, independent opinion from the standard gettext tools: valid .po syntax, format strings, plural forms,
+        # and every text of the English template present in each language file.
+        run: |
+          command -v msgfmt >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq gettext; }
+          cd pr
+          [ -f source/reachy.pot ] || { echo "no template yet"; exit 0; }
+          msgfmt -c -o /dev/null source/reachy.pot
+          for f in languages/*/reachy.po; do
+            [ -f "$f" ] || continue
+            echo "· $f: $(msgfmt -c --check-format -o /dev/null --statistics "$f" 2>&1 | tail -1)"
+            msgfmt -c --check-format -o /dev/null "$f"
+            msgcmp --use-fuzzy --use-untranslated "$f" source/reachy.pot
+          done
+
       - name: Progress
         run: node pr/tools/stats.mjs >> "$GITHUB_STEP_SUMMARY"

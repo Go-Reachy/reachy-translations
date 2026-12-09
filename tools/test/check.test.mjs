@@ -203,10 +203,30 @@ test('stats: counts translated and needs-review against the template; README tab
   const rows = collectStats(makeRepo({}));
   assert.deepEqual(rows.map((r) => [r.code, r.total, r.translated, r.fuzzy, r.percent]), [['ru', 4, 3, 1, 75]]);
   const table = renderTable(rows);
-  assert.match(table, /\| Русский \| `ru` \| testing \| 75 % \(3 \/ 4\) \| 1 \| \*looking for a maintainer\* \|/);
+  assert.match(table, /\| Русский \| `ru` \| testing \| 75 % \(3 \/ 4\) \| 1 \| English \| \*looking for a maintainer\* \|/);
   const readme = 'intro\n<!-- languages:start — generated -->\nOLD\n<!-- languages:end -->\nend';
   const out = updateReadme(readme, table);
   assert.ok(out.startsWith('intro\n<!-- languages:start — generated -->\n| Language'));
   assert.ok(out.endsWith('\n<!-- languages:end -->\nend'));
   assert.throws(() => updateReadme('no markers', table));
+});
+
+// ── CI-145: AI drafts and the per-language fallback ───────────────────────────
+const AI_RU = (po) => po.replace('#, fuzzy\nmsgctxt "terms.accept"', '# ai: a machine draft; a native speaker checks it, then removes "fuzzy" and this line\n#, fuzzy\nmsgctxt "terms.accept"');
+
+test('reader: translator comments are kept (the "# ai" line marks an AI draft)', () => {
+  const e = parsePo(AI_RU(GOOD_RU)).entries.find((x) => x.msgctxt === 'terms.accept');
+  assert.ok(e.comments[0].startsWith('ai:'));
+});
+
+test('stats: AI drafts are counted apart from other needs-review texts; the README shows them', () => {
+  const rows = collectStats(makeRepo({ 'languages/ru/reachy.po': AI_RU(GOOD_RU) }));
+  assert.deepEqual(rows.map((r) => [r.code, r.translated, r.fuzzy, r.ai]), [['ru', 3, 1, 1]]);
+  assert.match(renderTable(rows), /\| Русский \| `ru` \| testing \| 75 % \(3 \/ 4\) \| 1 \(1 AI\) \| English \|/);
+});
+
+test('check: fallback is optional, and only "english" or "ai"', () => {
+  const lang = (fallback) => JSON.stringify({ languages: [{ code: 'ru', name: 'Russian', native: 'Русский', status: 'testing', plurals: ['one', 'few', 'many'], pluralForms: RU_FORMS, maintainers: [], reviewers: [], fallback }] });
+  assert.equal(checkRepo(makeRepo({ 'languages.json': lang('ai') })).errors.length, 0);
+  assert.match(messages(checkRepo(makeRepo({ 'languages.json': lang('google') }))), /fallback must be "english" or "ai"/);
 });

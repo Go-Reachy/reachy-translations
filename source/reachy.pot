@@ -1,0 +1,4739 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Reachy app\n"
+"POT-Creation-Date: 2026-12-09\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Source: Do not edit. Made by reachy-mobile scripts/i18n-po.mjs export.\n"
+
+msgctxt "common.back"
+msgid "Back"
+msgstr ""
+
+msgctxt "common.cancel"
+msgid "Cancel"
+msgstr ""
+
+msgctxt "common.ok"
+msgid "OK"
+msgstr ""
+
+msgctxt "common.save"
+msgid "Save"
+msgstr ""
+
+msgctxt "common.delete"
+msgid "Delete"
+msgstr ""
+
+msgctxt "common.close"
+msgid "Close"
+msgstr ""
+
+msgctxt "common.done"
+msgid "Done"
+msgstr ""
+
+msgctxt "common.tryAgain"
+msgid "Try again"
+msgstr ""
+
+msgctxt "common.continue"
+msgid "Continue"
+msgstr ""
+
+msgctxt "common.next"
+msgid "Next"
+msgstr ""
+
+msgctxt "common.yes"
+msgid "Yes"
+msgstr ""
+
+msgctxt "common.no"
+msgid "No"
+msgstr ""
+
+msgctxt "common.edit"
+msgid "Edit"
+msgstr ""
+
+msgctxt "common.remove"
+msgid "Remove"
+msgstr ""
+
+msgctxt "common.send"
+msgid "Send"
+msgstr ""
+
+msgctxt "common.clear"
+msgid "Clear"
+msgstr ""
+
+msgctxt "tabs.dashboard"
+msgid "Dashboard"
+msgstr ""
+
+msgctxt "tabs.cars"
+msgid "Cars"
+msgstr ""
+
+msgctxt "tabs.map"
+msgid "Map"
+msgstr ""
+
+msgctxt "tabs.health"
+msgid "Health"
+msgstr ""
+
+msgctxt "tabs.more"
+msgid "More"
+msgstr ""
+
+msgctxt "nav.addCar"
+msgid "Add a car"
+msgstr ""
+
+msgctxt "nav.sticker"
+msgid "Your QR sticker"
+msgstr ""
+
+msgctxt "nav.account"
+msgid "Account"
+msgstr ""
+
+msgctxt "nav.password"
+msgid "Password"
+msgstr ""
+
+msgctxt "nav.store"
+msgid "Store"
+msgstr ""
+
+msgctxt "nav.scanCar"
+msgid "Scan a car"
+msgstr ""
+
+msgctxt "nav.vin"
+msgid "VIN"
+msgstr ""
+
+msgctxt "nav.shareCar"
+msgid "Share a car"
+msgstr ""
+
+msgctxt "nav.askToMove"
+msgid "Ask to move"
+msgstr ""
+
+msgctxt "nav.yourRequest"
+msgid "Your request"
+msgstr ""
+
+msgctxt "nav.file311"
+msgid "File 311"
+msgstr ""
+
+msgctxt "nav.respond"
+msgid "Respond"
+msgstr ""
+
+msgctxt "nav.violations"
+msgid "Violations"
+msgstr ""
+
+msgctxt "nav.violation"
+msgid "Violation"
+msgstr ""
+
+msgctxt "nav.licensePlate"
+msgid "License plate"
+msgstr ""
+
+msgctxt "nav.notifications"
+msgid "Notifications"
+msgstr ""
+
+msgctxt "nav.reminders"
+msgid "Reminders"
+msgstr ""
+
+msgctxt "nav.payAtNycFinance"
+msgid "Pay at NYC Finance"
+msgstr ""
+
+msgctxt "nav.dongle"
+msgid "Dongle"
+msgstr ""
+
+msgctxt "nav.troubleCode"
+msgid "Trouble code"
+msgstr ""
+
+msgctxt "nav.askAboutYourCar"
+msgid "Ask about your car"
+msgstr ""
+
+msgctxt "nav.odometer"
+msgid "Odometer"
+msgstr ""
+
+msgctxt "nav.roadsideHelp"
+msgid "Roadside help"
+msgstr ""
+
+msgctxt "nav.newRequest"
+msgid "New request"
+msgstr ""
+
+msgctxt "nav.pickup"
+msgid "Free stickers"
+msgstr ""
+
+msgctxt "nav.badgeScan"
+msgid "Scan your sticker"
+msgstr ""
+
+msgctxt "nav.security"
+msgid "Security"
+msgstr ""
+
+msgctxt "nav.keepLog"
+msgid "Keep a log"
+msgstr ""
+
+msgctxt "more.title"
+msgid "More"
+msgstr ""
+
+msgctxt "more.roadside"
+msgid "Roadside help"
+msgstr ""
+
+msgctxt "more.roadsideSub"
+msgid "Tow + repair shop, arranged for you · your requests"
+msgstr ""
+
+msgctxt "more.maintenance"
+msgid "Maintenance"
+msgstr ""
+
+msgctxt "more.maintenanceSub"
+msgid "Service history per car, prices, shops, what’s due"
+msgstr ""
+
+msgctxt "more.store"
+msgid "Store"
+msgstr ""
+
+msgctxt "more.storeSub"
+msgid "Windshield sticker, OBD dongle"
+msgstr ""
+
+msgctxt "more.history"
+msgid "History"
+msgstr ""
+
+msgctxt "more.historySub"
+msgid "Past requests about your cars"
+msgstr ""
+
+msgctxt "more.violations"
+msgid "Violations"
+msgstr ""
+
+msgctxt "more.violationsSub"
+msgid "NYC tickets on your plates, pay, reminders"
+msgstr ""
+
+msgctxt "more.account"
+msgid "Account"
+msgstr ""
+
+msgctxt "more.accountSub"
+msgid "Your sign-in, delete account"
+msgstr ""
+
+msgctxt "more.language"
+msgid "Language"
+msgstr ""
+
+msgctxt "more.partnerCode"
+msgid "Partner code"
+msgstr ""
+
+msgctxt "more.partnerCodeSub"
+msgid "Community discount on Premium · become a partner"
+msgstr ""
+
+msgctxt "more.help"
+msgid "Help & support"
+msgstr ""
+
+msgctxt "more.terms"
+msgid "Terms of Use"
+msgstr ""
+
+msgctxt "more.privacy"
+msgid "Privacy Policy"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "more.support"
+msgid "Support {app}"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "more.supportSub"
+msgid "Help keep {app} free for everyone"
+msgstr ""
+
+msgctxt "more.signOut"
+msgid "Sign out"
+msgstr ""
+
+msgctxt "more.checkUpdate"
+msgid "Check for app update"
+msgstr ""
+
+#. Keep as they are: {version}
+msgctxt "more.whatsNew"
+msgid "What's new in v{version}"
+msgstr ""
+
+msgctxt "more.premium.badge"
+msgid "Premium"
+msgstr ""
+
+msgctxt "more.premium.title"
+msgid "Never get a street-cleaning ticket"
+msgstr ""
+
+msgctxt "more.premium.live"
+msgid "Live Parking"
+msgstr ""
+
+msgctxt "more.premium.detect"
+msgid "Knows when you park"
+msgstr ""
+
+msgctxt "more.premium.remind"
+msgid "Move-your-car reminders"
+msgstr ""
+
+msgctxt "more.premium.tickets"
+msgid "Ticket alerts"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "more.premium.cars"
+msgid "Up to {count} cars"
+msgstr ""
+
+msgctxt "more.premium.ask"
+msgid "Ask about your car"
+msgstr ""
+
+msgctxt "more.premium.cta"
+msgid "See Premium"
+msgstr ""
+
+#. Keep as they are: {date}
+msgctxt "more.premium.endingTitle"
+msgid "Your Premium ends on {date}"
+msgstr ""
+
+#. Keep as they are: {price}
+msgctxt "more.premium.endingBody"
+msgid "Keep everything — Live Parking, reminders, more cars — for ${price} a year."
+msgstr ""
+
+msgctxt "more.premium.endingCta"
+msgid "Keep Premium"
+msgstr ""
+
+msgctxt "more.yourCars"
+msgid "Your cars"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "more.youAndApp"
+msgid "You & {app}"
+msgstr ""
+
+msgctxt "more.groupCar"
+msgid "Your car"
+msgstr ""
+
+msgctxt "more.groupAccount"
+msgid "Your account"
+msgstr ""
+
+msgctxt "more.groupShop"
+msgid "Shop & support"
+msgstr ""
+
+msgctxt "more.groupHelp"
+msgid "Help & privacy"
+msgstr ""
+
+msgctxt "more.groupTesters"
+msgid "Testers"
+msgstr ""
+
+msgctxt "more.tile.violations"
+msgid "NYC tickets on your plates"
+msgstr ""
+
+msgctxt "more.tile.maintenance"
+msgid "Services, prices, receipts"
+msgstr ""
+
+msgctxt "more.tile.roadside"
+msgid "Tow + repair, arranged"
+msgstr ""
+
+msgctxt "more.tile.history"
+msgid "Past requests"
+msgstr ""
+
+msgctxt "more.tile.store"
+msgid "Sticker, OBD adapter"
+msgstr ""
+
+msgctxt "more.tile.support"
+msgid "Keep it free for everyone"
+msgstr ""
+
+msgctxt "more.devices"
+msgid "Devices"
+msgstr ""
+
+msgctxt "more.devicesSub"
+msgid "Car beacon, OBD adapter, CarPlay"
+msgstr ""
+
+msgctxt "language.title"
+msgid "Language"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "language.intro"
+msgid "{app} will show its screens in the language you pick. It is saved on this phone."
+msgstr ""
+
+msgctxt "language.automatic"
+msgid "Automatic"
+msgstr ""
+
+#. Keep as they are: {language}
+msgctxt "language.automaticSub"
+msgid "Same as your phone — {language}"
+msgstr ""
+
+msgctxt "language.testing"
+msgid "testing"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "language.helpTranslate"
+msgid "Want {app} in your language? Write to support@goreachy.com — we welcome volunteer translators."
+msgstr ""
+
+msgctxt "signIn.couldNotSignIn"
+msgid "Could not sign in"
+msgstr ""
+
+msgctxt "signIn.enterEmail"
+msgid "Enter your email"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "signIn.enterEmailForPassword"
+msgid "The email you used to create your {app} account."
+msgstr ""
+
+msgctxt "signIn.enterPassword"
+msgid "Enter your password"
+msgstr ""
+
+msgctxt "signIn.enterPasswordBody"
+msgid "Forgot it? Tap \"Forgot password?\"."
+msgstr ""
+
+msgctxt "signIn.enterEmailForCode"
+msgid "We send a 6-digit code to sign you in."
+msgstr ""
+
+msgctxt "signIn.couldNotSendCode"
+msgid "Could not send the code"
+msgstr ""
+
+msgctxt "signIn.headline"
+msgid "Get reached before\nyou get a ticket."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "signIn.intro"
+msgid "Sign in to your {app} account, or create one."
+msgstr ""
+
+msgctxt "signIn.or"
+msgid "or"
+msgstr ""
+
+msgctxt "signIn.emailLabel"
+msgid "Email"
+msgstr ""
+
+msgctxt "signIn.emailPlaceholder"
+msgid "you@email.com"
+msgstr ""
+
+msgctxt "signIn.passwordLabel"
+msgid "Password"
+msgstr ""
+
+msgctxt "signIn.passwordPlaceholder"
+msgid "Your password"
+msgstr ""
+
+msgctxt "signIn.signIn"
+msgid "Sign in"
+msgstr ""
+
+msgctxt "signIn.forgotPassword"
+msgid "Forgot password?"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "signIn.newToReachy"
+msgid "New to {app}?"
+msgstr ""
+
+msgctxt "signIn.createAccount"
+msgid "Create an account"
+msgstr ""
+
+msgctxt "signIn.emailCodeInstead"
+msgid "Email me a sign-in code instead"
+msgstr ""
+
+msgctxt "signIn.legalBefore"
+msgid "By continuing you agree to the "
+msgstr ""
+
+msgctxt "signIn.legalAnd"
+msgid " and "
+msgstr ""
+
+msgctxt "signIn.legalAfter"
+msgid "."
+msgstr ""
+
+msgctxt "signIn.passkey"
+msgid "Sign in with a passkey"
+msgstr ""
+
+msgctxt "signIn.google"
+msgid "Sign in with Google"
+msgstr ""
+
+msgctxt "signUp.enterEmailBody"
+msgid "We send a code to this address to confirm it."
+msgstr ""
+
+msgctxt "signUp.checkPassword"
+msgid "Check your password"
+msgstr ""
+
+msgctxt "signUp.alreadyTitle"
+msgid "You already have an account"
+msgstr ""
+
+#. Keep as they are: {email}
+msgctxt "signUp.alreadyBody"
+msgid "{email} is already registered. Sign in with your password, or reset it if you forgot it."
+msgstr ""
+
+msgctxt "signUp.resetPassword"
+msgid "Reset password"
+msgstr ""
+
+msgctxt "signUp.couldNotCreate"
+msgid "Could not create the account"
+msgstr ""
+
+msgctxt "signUp.title"
+msgid "Create your account"
+msgstr ""
+
+msgctxt "signUp.intro"
+msgid "We'll email you a code to confirm your address."
+msgstr ""
+
+#. Keep as they are: {min}
+msgctxt "signUp.passwordPlaceholder"
+msgid "At least {min} characters"
+msgstr ""
+
+msgctxt "signUp.repeatPassword"
+msgid "Repeat password"
+msgstr ""
+
+msgctxt "signUp.repeatPlaceholder"
+msgid "Type it again"
+msgstr ""
+
+#. Keep as they are: {min}
+msgctxt "signUp.passwordHint"
+msgid "At least {min} characters, with letters and a number."
+msgstr ""
+
+msgctxt "signUp.createAccount"
+msgid "Create account"
+msgstr ""
+
+msgctxt "signUp.legalBefore"
+msgid "By creating an account you agree to the "
+msgstr ""
+
+msgctxt "signUp.legalAnd"
+msgid " and "
+msgstr ""
+
+msgctxt "signUp.legalAfter"
+msgid "."
+msgstr ""
+
+msgctxt "emailCode.signinTitle"
+msgid "Check your email"
+msgstr ""
+
+#. Keep as they are: {email}
+msgctxt "emailCode.signinBody"
+msgid "We sent a 6-digit code to {email}. It works for 5 minutes."
+msgstr ""
+
+msgctxt "emailCode.signupTitle"
+msgid "Confirm your email"
+msgstr ""
+
+#. Keep as they are: {email}
+msgctxt "emailCode.signupBody"
+msgid "To finish creating your account, enter the 6-digit code we sent to {email}. It works for 5 minutes."
+msgstr ""
+
+msgctxt "emailCode.signupButton"
+msgid "Confirm"
+msgstr ""
+
+msgctxt "emailCode.recoveryTitle"
+msgid "Check your email"
+msgstr ""
+
+#. Keep as they are: {email}
+msgctxt "emailCode.recoveryBody"
+msgid "To reset your password, enter the 6-digit code we sent to {email}. It works for 5 minutes."
+msgstr ""
+
+msgctxt "emailCode.expiredTitle"
+msgid "Code expired"
+msgstr ""
+
+msgctxt "emailCode.expiredBody"
+msgid "Codes work for 5 minutes. Send a new one."
+msgstr ""
+
+msgctxt "emailCode.wrongCode"
+msgid "Wrong code"
+msgstr ""
+
+msgctxt "emailCode.almostThere"
+msgid "Almost there"
+msgstr ""
+
+#. Keep as they are: {reason}
+msgctxt "emailCode.almostThereBody"
+msgid "Your code worked, but we couldn't open your account. {reason} Tap \"Try again\"."
+msgstr ""
+
+msgctxt "emailCode.couldNotFinish"
+msgid "Could not finish signing in"
+msgstr ""
+
+#. Keep as they are: {error}
+msgctxt "emailCode.couldNotFinishBody"
+msgid "{error}. Tap \"Sign in\" again."
+msgstr ""
+
+msgctxt "emailCode.stillNotWorking"
+msgid "Still not working"
+msgstr ""
+
+msgctxt "emailCode.checkConnection"
+msgid "Check your connection and try again."
+msgstr ""
+
+msgctxt "emailCode.codeLabel"
+msgid "Code"
+msgstr ""
+
+#. Keep as they are: {time}
+msgctxt "emailCode.expiresIn"
+msgid "Code expires in {time}"
+msgstr ""
+
+msgctxt "emailCode.expiredHint"
+msgid "Code expired. Send a new one."
+msgstr ""
+
+#. Keep as they are: {seconds}
+msgctxt "emailCode.resendIn"
+msgid "Send a new code in {seconds}s"
+msgstr ""
+
+msgctxt "emailCode.resend"
+msgid "Send a new code"
+msgstr ""
+
+msgctxt "emailCode.noEmail"
+msgid "No email? Check spam, or go back and fix the address."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "forgotPassword.enterEmailBody"
+msgid "The email of your {app} account."
+msgstr ""
+
+msgctxt "forgotPassword.title"
+msgid "Reset your password"
+msgstr ""
+
+msgctxt "forgotPassword.intro"
+msgid "Enter your account's email. We'll send a 6-digit code so you can choose a new password."
+msgstr ""
+
+msgctxt "forgotPassword.sendCode"
+msgid "Send code"
+msgstr ""
+
+msgctxt "newPassword.enterCode"
+msgid "Enter the code"
+msgstr ""
+
+msgctxt "newPassword.enterCodeBody"
+msgid "We emailed you a 6-digit code to confirm it is you."
+msgstr ""
+
+msgctxt "newPassword.checkEmail"
+msgid "Check your email"
+msgstr ""
+
+msgctxt "newPassword.checkEmailBody"
+msgid "To keep your account safe, we sent you a 6-digit code. Enter it below, then tap Save again."
+msgstr ""
+
+msgctxt "newPassword.couldNotSave"
+msgid "Could not save the password"
+msgstr ""
+
+msgctxt "newPassword.saved"
+msgid "Password saved"
+msgstr ""
+
+msgctxt "newPassword.savedBody"
+msgid "Use it next time you sign in."
+msgstr ""
+
+msgctxt "newPassword.recoveryTitle"
+msgid "Choose a new password"
+msgstr ""
+
+msgctxt "newPassword.changeTitle"
+msgid "Password"
+msgstr ""
+
+msgctxt "newPassword.recoveryIntro"
+msgid "Your email is confirmed. Pick a new password for your account."
+msgstr ""
+
+msgctxt "newPassword.changeIntro"
+msgid "Set a password to sign in with your email and password."
+msgstr ""
+
+msgctxt "newPassword.newLabel"
+msgid "New password"
+msgstr ""
+
+msgctxt "newPassword.repeatLabel"
+msgid "Repeat new password"
+msgstr ""
+
+msgctxt "newPassword.codeLabel"
+msgid "Code from your email"
+msgstr ""
+
+msgctxt "newPassword.save"
+msgid "Save password"
+msgstr ""
+
+msgctxt "phone.checkNumber"
+msgid "Check the number"
+msgstr ""
+
+msgctxt "phone.checkNumberBody"
+msgid "Enter a 10-digit US mobile number."
+msgstr ""
+
+msgctxt "phone.usedTitle"
+msgid "Number already used"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "phone.usedBody"
+msgid "This number is on another {app} account. Sign in with the email of that account, or contact support@goreachy.com."
+msgstr ""
+
+msgctxt "phone.noConnection"
+msgid "No connection"
+msgstr ""
+
+msgctxt "phone.noConnectionBody"
+msgid "Check your internet and try again."
+msgstr ""
+
+msgctxt "phone.couldNotSave"
+msgid "Could not save"
+msgstr ""
+
+msgctxt "phone.title"
+msgid "One last step"
+msgstr ""
+
+msgctxt "phone.intro"
+msgid "Add your mobile number to your account. We don't send texts yet, and your number is never shown to anyone."
+msgstr ""
+
+msgctxt "phone.label"
+msgid "Mobile number · optional"
+msgstr ""
+
+msgctxt "phone.placeholder"
+msgid "+1 917 555 0182"
+msgstr ""
+
+msgctxt "phone.finish"
+msgid "Finish"
+msgstr ""
+
+msgctxt "phone.skip"
+msgid "Skip for now"
+msgstr ""
+
+msgctxt "phone.otherAccount"
+msgid "Use a different account"
+msgstr ""
+
+msgctxt "phone.otherAccountTitle"
+msgid "Use a different account?"
+msgstr ""
+
+msgctxt "phone.otherAccountBody"
+msgid "You'll leave this account and go back to sign in."
+msgstr ""
+
+msgctxt "phone.otherAccountStay"
+msgid "Stay here"
+msgstr ""
+
+msgctxt "phone.otherAccountYes"
+msgid "Sign out"
+msgstr ""
+
+msgctxt "phone.usOnly"
+msgid "US numbers only for now."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "terms.point1"
+msgid "{app} is a helper, not a guarantee. Street-cleaning and hydrant info comes from NYC open data, maps and your phone’s location — any of them can be wrong, late or missing."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "terms.point2"
+msgid "Always check the posted signs. You are responsible for where you park; {app} is not liable for tickets, tows or missed reminders."
+msgstr ""
+
+msgctxt "terms.point3"
+msgid "People who scan your car never see your phone number or email, and we never sell your data."
+msgstr ""
+
+msgctxt "terms.pleaseTryAgain"
+msgid "Please try again."
+msgstr ""
+
+msgctxt "terms.title"
+msgid "Before you start"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "terms.intro"
+msgid "Please read and accept how {app} works."
+msgstr ""
+
+msgctxt "terms.readTerms"
+msgid "Read the Terms of Use"
+msgstr ""
+
+msgctxt "terms.readPrivacy"
+msgid "Read the Privacy Policy"
+msgstr ""
+
+msgctxt "terms.agreeLabel"
+msgid "I have read and agree to the Terms of Use and Privacy Policy"
+msgstr ""
+
+msgctxt "terms.agreeContinue"
+msgid "Agree and continue"
+msgstr ""
+
+msgctxt "terms.termsOfUse"
+msgid "Terms of Use"
+msgstr ""
+
+msgctxt "terms.privacyPolicy"
+msgid "Privacy Policy"
+msgstr ""
+
+msgctxt "enableNotifications.title"
+msgid "Turn on notifications"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "enableNotifications.body"
+msgid "{app} tells you when someone needs you to move your car and before street cleaning starts on your block. Without notifications you'd miss them — so {app} needs them on to work."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "enableNotifications.blocked"
+msgid "Notifications are off for {app}. Tap below, then turn on \"Allow Notifications\"."
+msgstr ""
+
+msgctxt "enableNotifications.openSettings"
+msgid "Open Settings"
+msgstr ""
+
+msgctxt "enableNotifications.turnOn"
+msgid "Turn on notifications"
+msgstr ""
+
+msgctxt "enableNotifications.sampleRequest"
+msgid "Someone needs you to move"
+msgstr ""
+
+msgctxt "enableNotifications.sampleCleaning"
+msgid "Street cleaning on your block soon"
+msgstr ""
+
+msgctxt "enableNotifications.now"
+msgid "Now"
+msgstr ""
+
+msgctxt "enableNotifications.soon"
+msgid "7:30"
+msgstr ""
+
+msgctxt "account.deleteTitle"
+msgid "Delete your account?"
+msgstr ""
+
+msgctxt "account.deleteBody"
+msgid "We delete your account, cars and history within 30 days. This cannot be undone."
+msgstr ""
+
+msgctxt "account.requestDeletion"
+msgid "Request deletion"
+msgstr ""
+
+msgctxt "account.title"
+msgid "Account"
+msgstr ""
+
+msgctxt "account.signedInAs"
+msgid "Signed in as"
+msgstr ""
+
+msgctxt "account.appleRelay"
+msgid "A private Apple address — Apple forwards our emails to your real inbox."
+msgstr ""
+
+msgctxt "account.password"
+msgid "Password"
+msgstr ""
+
+msgctxt "account.passwordBody"
+msgid "Sign in with your email and a password. Signed in with a code, Apple or Google? You can add one here too."
+msgstr ""
+
+msgctxt "account.setPassword"
+msgid "Set or change password"
+msgstr ""
+
+msgctxt "account.deleteAccount"
+msgid "Delete my account"
+msgstr ""
+
+msgctxt "account.subscription"
+msgid "Subscription"
+msgstr ""
+
+msgctxt "account.planFree"
+msgid "Free plan"
+msgstr ""
+
+#. Keep as they are: {count} {max}
+msgctxt "account.carsLine"
+msgid "{count} of {max} car"
+msgid_plural "{count} of {max} cars"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {max}
+msgctxt "account.carsPremium"
+msgid "up to {max} with Premium"
+msgstr ""
+
+msgctxt "account.managePremium"
+msgid "Manage Premium"
+msgstr ""
+
+msgctxt "account.settings"
+msgid "Settings"
+msgstr ""
+
+msgctxt "account.freeBadge"
+msgid "Free"
+msgstr ""
+
+msgctxt "account.helpPrivacy"
+msgid "Help & privacy"
+msgstr ""
+
+#. Keep as they are: {min}
+msgctxt "password.tooShort"
+msgid "Use at least {min} characters."
+msgstr ""
+
+msgctxt "password.needsLettersAndNumber"
+msgid "Use letters and at least one number."
+msgstr ""
+
+msgctxt "password.noMatch"
+msgid "The two passwords don't match."
+msgstr ""
+
+msgctxt "authErrors.network"
+msgid "No connection. Check your internet and try again."
+msgstr ""
+
+msgctxt "authErrors.wrongCredentials"
+msgid "Wrong email or password. Try again, or tap \"Forgot password?\"."
+msgstr ""
+
+msgctxt "authErrors.emailNotConfirmed"
+msgid "Confirm your email first: enter the code we sent you."
+msgstr ""
+
+msgctxt "authErrors.samePassword"
+msgid "Choose a password different from your current one."
+msgstr ""
+
+#. Keep as they are: {min}
+msgctxt "authErrors.weakPassword"
+msgid "That password is too easy to guess. Use at least {min} characters with letters and numbers."
+msgstr ""
+
+msgctxt "authErrors.badCode"
+msgid "That code is wrong or has expired. Check the latest email or send a new code."
+msgstr ""
+
+msgctxt "authErrors.tooManyTries"
+msgid "Too many tries. Wait a minute, then try again."
+msgstr ""
+
+#. Keep as they are: {error}
+msgctxt "authErrors.unknown"
+msgid "Something went wrong ({error}). Try again."
+msgstr ""
+
+msgctxt "authErrors.suspended"
+msgid "This account is paused. Contact support@goreachy.com."
+msgstr ""
+
+msgctxt "authErrors.couldNotOpen"
+msgid "Could not open your account. Try again."
+msgstr ""
+
+msgctxt "authErrors.appleIncomplete"
+msgid "Apple did not complete the sign-in. Try again."
+msgstr ""
+
+msgctxt "authErrors.appleFailed"
+msgid "Apple sign-in did not work. Try again or use email."
+msgstr ""
+
+msgctxt "authErrors.googleIncomplete"
+msgid "Google did not complete the sign-in. Try again."
+msgstr ""
+
+msgctxt "authErrors.googleFailed"
+msgid "Google sign-in did not work. Try again or use email."
+msgstr ""
+
+msgctxt "authErrors.tryAgain"
+msgid "Try again."
+msgstr ""
+
+#. Keep as they are: {build}
+msgctxt "updates.build"
+msgid "Build {build}"
+msgstr ""
+
+msgctxt "updates.off"
+msgid "updates off"
+msgstr ""
+
+msgctxt "updates.asInstalled"
+msgid "as installed"
+msgstr ""
+
+#. Keep as they are: {date}
+msgctxt "updates.updateOf"
+msgid "update of {date}"
+msgstr ""
+
+msgctxt "updates.title"
+msgid "Updates"
+msgstr ""
+
+msgctxt "updates.offBody"
+msgid "Updates are off in this build."
+msgstr ""
+
+msgctxt "updates.upToDate"
+msgid "Up to date"
+msgstr ""
+
+msgctxt "updates.ready"
+msgid "Update ready"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "updates.readyBody"
+msgid "{app} will restart with the newest version."
+msgstr ""
+
+msgctxt "updates.restart"
+msgid "Restart"
+msgstr ""
+
+msgctxt "updates.checkFailed"
+msgid "Could not check for updates"
+msgstr ""
+
+msgctxt "updates.latest"
+msgid "latest"
+msgstr ""
+
+#. Keep as they are: {version}
+msgctxt "updates.newer"
+msgid "latest {version} — tap to update"
+msgstr ""
+
+msgctxt "updates.newerUnknown"
+msgid "update available — tap"
+msgstr ""
+
+msgctxt "updates.updateNow"
+msgid "Update the app now"
+msgstr ""
+
+msgctxt "updates.checking"
+msgid "Checking for an update…"
+msgstr ""
+
+msgctxt "updates.downloading"
+msgid "Downloading — the app restarts by itself"
+msgstr ""
+
+msgctxt "ui.hidePassword"
+msgid "Hide password"
+msgstr ""
+
+msgctxt "ui.showPassword"
+msgid "Show password"
+msgstr ""
+
+msgctxt "ui.hide"
+msgid "Hide"
+msgstr ""
+
+msgctxt "ui.show"
+msgid "Show"
+msgstr ""
+
+msgctxt "inbox.label"
+msgid "Notifications"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "inbox.labelUnread"
+msgid "Notifications, {count} unread"
+msgid_plural "Notifications, {count} unread"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "notifications.markAllRead"
+msgid "Mark all read"
+msgstr ""
+
+msgctxt "notifications.empty"
+msgid "No notifications yet"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "notifications.emptyBody"
+msgid "Requests to move, {app} news and violation alerts show up here."
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "notifications.markAllAsRead"
+msgid "Mark all as read ({count})"
+msgstr ""
+
+#. Keep as they are: {title}
+msgctxt "notifications.unreadLabel"
+msgid "Unread. {title}"
+msgstr ""
+
+msgctxt "notifications.privacyNote"
+msgid "Violation alerts never show plate numbers, places or amounts."
+msgstr ""
+
+msgctxt "notifications.justNow"
+msgid "Just now"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "notifications.minAgo"
+msgid "{count} min ago"
+msgid_plural "{count} min ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {time}
+msgctxt "notifications.today"
+msgid "Today, {time}"
+msgstr ""
+
+msgctxt "notifications.yesterday"
+msgid "Yesterday"
+msgstr ""
+
+msgctxt "notifications.cat.all"
+msgid "All"
+msgstr ""
+
+msgctxt "notifications.cat.requests"
+msgid "Requests"
+msgstr ""
+
+msgctxt "notifications.cat.tickets"
+msgid "Tickets"
+msgstr ""
+
+msgctxt "notifications.cat.news"
+msgid "Reachy"
+msgstr ""
+
+msgctxt "notifications.section.now"
+msgid "Needs you now"
+msgstr ""
+
+msgctxt "notifications.section.today"
+msgid "Today"
+msgstr ""
+
+msgctxt "notifications.section.week"
+msgid "This week"
+msgstr ""
+
+msgctxt "notifications.section.earlier"
+msgid "Earlier"
+msgstr ""
+
+msgctxt "dashboard.title"
+msgid "Dashboard"
+msgstr ""
+
+msgctxt "dashboard.statusActive"
+msgid "Active"
+msgstr ""
+
+msgctxt "dashboard.statusIdle"
+msgid "Idle"
+msgstr ""
+
+#. Keep as they are: {phone}
+msgctxt "dashboard.invite.title"
+msgid "{phone} wants to share a car with you"
+msgstr ""
+
+#. Keep as they are: {car}
+msgctxt "dashboard.invite.body"
+msgid "Be a responder for {car}? It won't show in your cars until you accept."
+msgstr ""
+
+msgctxt "dashboard.invite.theirCar"
+msgid "their car"
+msgstr ""
+
+msgctxt "dashboard.invite.accept"
+msgid "Yes, add me"
+msgstr ""
+
+msgctxt "dashboard.invite.decline"
+msgid "No thanks"
+msgstr ""
+
+#. Keep as they are: {car} {count}
+msgctxt "dashboard.needsMoved"
+msgid "Someone needs your {car} moved"
+msgid_plural "{count} people need your {car} moved"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {count}
+msgctxt "dashboard.needsMovedShared"
+msgid "Someone needs a shared car moved"
+msgid_plural "{count} people need a shared car moved"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "dashboard.carFallback"
+msgid "car"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "dashboard.waiting"
+msgid "A Reacher is waiting for a reply."
+msgid_plural "{count} Reachers are waiting for a reply."
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {count} {place}
+msgctxt "dashboard.waitingAt"
+msgid "A Reacher is waiting for a reply at {place}."
+msgid_plural "{count} Reachers are waiting for a reply at {place}."
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "dashboard.respondNow"
+msgid "Respond now"
+msgstr ""
+
+msgctxt "dashboard.callOwner"
+msgid "Call owner"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "dashboard.welcome.title"
+msgid "Welcome to {app}"
+msgstr ""
+
+msgctxt "dashboard.welcome.body"
+msgid "Add your car to get a QR sticker, or report a car that's blocking you."
+msgstr ""
+
+msgctxt "dashboard.welcome.addCar"
+msgid "Add your car & get a QR"
+msgstr ""
+
+msgctxt "dashboard.allClear.title"
+msgid "All clear"
+msgstr ""
+
+msgctxt "dashboard.allClear.body"
+msgid "No active requests right now. We'll alert you if a Reacher needs you to move."
+msgstr ""
+
+msgctxt "dashboard.stats.activeStickers"
+msgid "Active stickers"
+msgstr ""
+
+msgctxt "dashboard.stats.requestsAllTime"
+msgid "Requests all-time"
+msgstr ""
+
+msgctxt "dashboard.stats.ticketFree"
+msgid "Days ticket-free"
+msgstr ""
+
+msgctxt "dashboard.scanBlocker"
+msgid "Someone blocking you? Scan their car"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "dashboard.requestLabel"
+msgid "Request · {count} waiting"
+msgid_plural "Request · {count} waiting"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {count}
+msgctxt "dashboard.clearLabel"
+msgid "{count} sticker on · no requests"
+msgid_plural "{count} stickers on · no requests"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {ago} {car}
+msgctxt "dashboard.car.parkedAgo"
+msgid "{car} · parked {ago}"
+msgstr ""
+
+#. Keep as they are: {street}
+msgctxt "dashboard.car.parkedOn"
+msgid "Parked on {street}"
+msgstr ""
+
+msgctxt "dashboard.car.savedSpot"
+msgid "your saved spot"
+msgstr ""
+
+msgctxt "dashboard.car.moveBefore"
+msgid "Street cleaning — move before"
+msgstr ""
+
+msgctxt "dashboard.car.noCleaning"
+msgid "No street cleaning coming up here"
+msgstr ""
+
+msgctxt "dashboard.car.showOnMap"
+msgid "Show on map"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "dashboard.car.minAgo"
+msgid "{count} min ago"
+msgid_plural "{count} min ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {count}
+msgctxt "dashboard.car.hAgo"
+msgid "{count} h ago"
+msgid_plural "{count} h ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {count}
+msgctxt "dashboard.car.dAgo"
+msgid "{count} day ago"
+msgid_plural "{count} days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {count}
+msgctxt "dashboard.car.inMin"
+msgid "in {count} min"
+msgid_plural "in {count} min"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {count}
+msgctxt "dashboard.car.inH"
+msgid "in {count} h"
+msgid_plural "in {count} h"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "dashboard.car.moved"
+msgid "I moved it"
+msgstr ""
+
+msgctxt "dashboard.blocked.title"
+msgid "Blocked in?"
+msgstr ""
+
+msgctxt "dashboard.blocked.body"
+msgid "Scan the Reachy sticker on the car — before calling 311"
+msgstr ""
+
+msgctxt "cars.title"
+msgid "Your cars"
+msgstr ""
+
+msgctxt "cars.intro"
+msgid "Each car has its own QR sticker. Toggle a sticker off to stop getting requests."
+msgstr ""
+
+msgctxt "cars.removeVin.title"
+msgid "Remove VIN?"
+msgstr ""
+
+msgctxt "cars.removeVin.message"
+msgid "Reachers will only be able to reach you by QR."
+msgstr ""
+
+msgctxt "cars.removeVin.button"
+msgid "Remove VIN"
+msgstr ""
+
+#. Keep as they are: {phone}
+msgctxt "cars.invite.title"
+msgid "{phone} wants to share a car with you"
+msgstr ""
+
+msgctxt "cars.invite.body"
+msgid "It won't show in your cars until you accept."
+msgstr ""
+
+msgctxt "cars.invite.accept"
+msgid "Yes, add me"
+msgstr ""
+
+msgctxt "cars.invite.decline"
+msgid "No thanks"
+msgstr ""
+
+msgctxt "cars.empty.title"
+msgid "No cars yet"
+msgstr ""
+
+msgctxt "cars.empty.body"
+msgid "Add one to get your QR sticker — Reachers scan it to quietly ask you to move."
+msgstr ""
+
+msgctxt "cars.unlabeled"
+msgid "Unlabeled car"
+msgstr ""
+
+msgctxt "cars.status.active"
+msgid "active"
+msgstr ""
+
+msgctxt "cars.status.off"
+msgid "off"
+msgstr ""
+
+#. Keep as they are: {list}
+msgctxt "cars.sharedWith"
+msgid "Shared with {list}"
+msgstr ""
+
+#. Keep as they are: {phone}
+msgctxt "cars.sharedPending"
+msgid "{phone} (pending)"
+msgstr ""
+
+#. Keep as they are: {plate} {state}
+msgctxt "cars.plate"
+msgid "Plate {plate} · {state}"
+msgstr ""
+
+msgctxt "cars.addPlate"
+msgid "Add license plate"
+msgstr ""
+
+msgctxt "cars.maintenance"
+msgid "Maintenance"
+msgstr ""
+
+msgctxt "cars.viewQr"
+msgid "View / print QR"
+msgstr ""
+
+#. Keep as they are: {vin}
+msgctxt "cars.vinEdit"
+msgid "VIN {vin} · Edit"
+msgstr ""
+
+msgctxt "cars.addVin"
+msgid "Add VIN backup"
+msgstr ""
+
+msgctxt "cars.manageSharing"
+msgid "Manage sharing"
+msgstr ""
+
+msgctxt "cars.shareThisCar"
+msgid "Share this car"
+msgstr ""
+
+msgctxt "cars.addCar"
+msgid "Add a car"
+msgstr ""
+
+msgctxt "cars.sharedWithMe.title"
+msgid "Shared with me"
+msgstr ""
+
+msgctxt "cars.sharedWithMe.body"
+msgid "You're a responder on these; their requests show on your dashboard."
+msgstr ""
+
+msgctxt "cars.sharedWithMe.fallback"
+msgid "Shared car"
+msgstr ""
+
+#. Keep as they are: {phone}
+msgctxt "cars.sharedWithMe.owner"
+msgid "Owner {phone}"
+msgstr ""
+
+msgctxt "cars.sharedWithMe.callOwner"
+msgid "Call owner"
+msgstr ""
+
+msgctxt "cars.details"
+msgid "Details"
+msgstr ""
+
+msgctxt "cars.hideDetails"
+msgid "Hide details"
+msgstr ""
+
+msgctxt "cars.pinColour"
+msgid "Pin colour on the map"
+msgstr ""
+
+msgctxt "cars.colour.green"
+msgid "Green"
+msgstr ""
+
+msgctxt "cars.colour.blue"
+msgid "Blue"
+msgstr ""
+
+msgctxt "cars.colour.purple"
+msgid "Purple"
+msgstr ""
+
+msgctxt "cars.colour.bronze"
+msgid "Bronze"
+msgstr ""
+
+msgctxt "cars.colour.pink"
+msgid "Pink"
+msgstr ""
+
+msgctxt "cars.colour.teal"
+msgid "Teal"
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "cars.vinAsk.title"
+msgid "{name} read a VIN"
+msgstr ""
+
+#. Keep as they are: {vin}
+msgctxt "cars.vinAsk.body"
+msgid "VIN {vin} isn't on any of your cars yet. Which car is this dongle plugged into?"
+msgstr ""
+
+msgctxt "cars.vinAsk.notMine"
+msgid "Not one of my cars"
+msgstr ""
+
+msgctxt "cars.vinAsk.failed"
+msgid "Could not save it. Please try again."
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "cars.dongle.live"
+msgid "{name} · connected now"
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "cars.dongle.liveMatches"
+msgid "{name} · connected now · VIN matches"
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "cars.dongle.off"
+msgid "{name} · not connected — connects when you start the car"
+msgstr ""
+
+msgctxt "cars.dongle.connect"
+msgid "Connect an OBD dongle"
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "cars.dongle.matches"
+msgid "{name} · VIN matches"
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "cars.dongle.linked"
+msgid "{name} · connected to this car"
+msgstr ""
+
+msgctxt "cars.qrOn"
+msgid "QR sticker on"
+msgstr ""
+
+msgctxt "cars.qrOff"
+msgid "QR sticker off — no requests"
+msgstr ""
+
+msgctxt "cars.removeCar.button"
+msgid "Remove this car"
+msgstr ""
+
+#. Keep as they are: {car}
+msgctxt "cars.removeCar.title"
+msgid "Remove {car}?"
+msgstr ""
+
+msgctxt "cars.removeCar.message"
+msgid "Its QR sticker stops working right away and the car is removed from your account. This can't be undone."
+msgstr ""
+
+msgctxt "cars.removeCar.failed"
+msgid "Couldn't remove the car. Check your connection and try again."
+msgstr ""
+
+msgctxt "cars.plateTitle"
+msgid "Plate"
+msgstr ""
+
+msgctxt "cars.beacon"
+msgid "Car beacon"
+msgstr ""
+
+msgctxt "cars.beaconAdd"
+msgid "Add a car beacon"
+msgstr ""
+
+msgctxt "addCar.others.title"
+msgid "Does anyone else drive this car?"
+msgstr ""
+
+msgctxt "addCar.others.body"
+msgid "If someone moves the car without Reachy on their phone, you can keep getting street-cleaning reminders for a spot the car has already left. Invite them: they get an email to install Reachy and accept the car. After that, when either of you moves it, the other one's old reminders stop."
+msgstr ""
+
+msgctxt "addCar.others.emailField"
+msgid "Their email"
+msgstr ""
+
+msgctxt "addCar.others.emailPlaceholder"
+msgid "name@example.com"
+msgstr ""
+
+msgctxt "addCar.others.invalid"
+msgid "Enter a valid email address, or switch the question to No."
+msgstr ""
+
+msgctxt "addCar.others.sentTitle"
+msgid "Invitation sent"
+msgstr ""
+
+#. Keep as they are: {email}
+msgctxt "addCar.others.sentBody"
+msgid "We emailed {email}. The car shows up in their Reachy once they accept."
+msgstr ""
+
+#. Keep as they are: {why}
+msgctxt "addCar.others.failed"
+msgid "The car was added, but the invitation could not be sent ({why}). You can invite them again from Cars → Share."
+msgstr ""
+
+msgctxt "addCar.title"
+msgid "Add a car"
+msgstr ""
+
+msgctxt "addCar.intro"
+msgid "Give it a label so you can tell your stickers apart (e.g. \"Blue Camry\"). Optional — the Reacher never sees it until we tell them which car. Once you enter it, we generate your QR sticker."
+msgstr ""
+
+msgctxt "addCar.dongleVinBefore"
+msgid "VIN from your dongle: "
+msgstr ""
+
+msgctxt "addCar.dongleVinAfter"
+msgid " — it's saved on this car."
+msgstr ""
+
+msgctxt "addCar.labelField"
+msgid "Label this car · optional"
+msgstr ""
+
+msgctxt "addCar.labelPlaceholder"
+msgid "Blue Camry"
+msgstr ""
+
+msgctxt "addCar.plateNote"
+msgid "License plate is optional. With it we find every NYC violation on this car and remind you before late penalties."
+msgstr ""
+
+msgctxt "addCar.generate"
+msgid "Generate my QR sticker"
+msgstr ""
+
+msgctxt "addCar.errors.createFailed"
+msgid "Could not create sticker"
+msgstr ""
+
+msgctxt "addCar.errors.tryAgain"
+msgid "Try again."
+msgstr ""
+
+msgctxt "addCar.errors.vinNotSaved"
+msgid "Car added, VIN not saved"
+msgstr ""
+
+msgctxt "addCar.errors.vinTaken"
+msgid "That VIN is already on another car."
+msgstr ""
+
+msgctxt "addCar.errors.addVinLater"
+msgid "Add the VIN from the car's page in Cars."
+msgstr ""
+
+msgctxt "addCar.noDongle.title"
+msgid "No dongle for this car"
+msgstr ""
+
+msgctxt "addCar.noDongle.body"
+msgid "Without an OBD dongle we can't tell which car is parked where. We recommend one dongle per car."
+msgstr ""
+
+msgctxt "addCar.noDongle.anyway"
+msgid "Add anyway"
+msgstr ""
+
+msgctxt "addCar.noDongle.get"
+msgid "Get a dongle"
+msgstr ""
+
+msgctxt "addCar.sectionCar"
+msgid "The car"
+msgstr ""
+
+msgctxt "addCar.sectionPlate"
+msgid "License plate · optional"
+msgstr ""
+
+msgctxt "sticker.intro"
+msgid "This is a real, scannable QR. Print it and place it inside your windshield. Scanning it opens the Reacher's \"ask me to move\" page."
+msgstr ""
+
+msgctxt "sticker.title"
+msgid "Your QR sticker"
+msgstr ""
+
+#. Keep as they are: {label}
+msgctxt "sticker.titleWithLabel"
+msgid "Your QR sticker · {label}"
+msgstr ""
+
+#. Keep as they are: {vin}
+msgctxt "sticker.alsoVin"
+msgid "Also scannable by VIN {vin}"
+msgstr ""
+
+msgctxt "sticker.shareLink"
+msgid "Share link"
+msgstr ""
+
+msgctxt "sticker.backToCars"
+msgid "Back to my cars"
+msgstr ""
+
+#. Keep as they are: {token}
+msgctxt "sticker.token"
+msgid "Token {token} — random & revocable."
+msgstr ""
+
+msgctxt "sticker.notReady.title"
+msgid "One moment"
+msgstr ""
+
+msgctxt "sticker.notReady.message"
+msgid "Give the code a second to render, then try again."
+msgstr ""
+
+msgctxt "sticker.print.button"
+msgid "Print / save sticker"
+msgstr ""
+
+msgctxt "sticker.print.headline"
+msgid "Need me to move?"
+msgstr ""
+
+msgctxt "sticker.print.lede"
+msgid "Scan — I get a ping and I’m on my way."
+msgstr ""
+
+#. Keep as they are: {vin}
+msgctxt "sticker.print.vin"
+msgid "QR worn off? VIN {vin}"
+msgstr ""
+
+msgctxt "sticker.print.foot"
+msgid "No app needed · just point your camera"
+msgstr ""
+
+msgctxt "sticker.get.title"
+msgid "Get a QR sticker"
+msgstr ""
+
+msgctxt "sticker.get.body"
+msgid "Durable stickers are free at partner places near you. Need one today? Print a temporary QR on A4 or Letter paper."
+msgstr ""
+
+msgctxt "sticker.get.find"
+msgid "Find a free sticker near you"
+msgstr ""
+
+msgctxt "sticker.get.temp"
+msgid "Print a temporary QR now"
+msgstr ""
+
+msgctxt "sticker.get.pdf"
+msgid "Save or share as PDF"
+msgstr ""
+
+msgctxt "sticker.get.how"
+msgid "Put the page inside the windshield with the QR facing out. When you activate a free sticker, it replaces this QR — then throw the paper away."
+msgstr ""
+
+msgctxt "sticker.get.ask"
+msgid "How do you want to get your QR?"
+msgstr ""
+
+msgctxt "sticker.get.scan"
+msgid "Scan your sticker"
+msgstr ""
+
+msgctxt "sticker.get.scanNote"
+msgid "Picked up or bought a Reachy sticker? Scan it right there at the pickup place, so you know it works before you leave."
+msgstr ""
+
+msgctxt "sticker.temp.tag"
+msgid "TEMPORARY QR"
+msgstr ""
+
+#. Keep as they are: {address} {place}
+msgctxt "sticker.temp.place"
+msgid "Free durable sticker: {place}, {address}"
+msgstr ""
+
+msgctxt "sticker.temp.placeAny"
+msgid "Free durable sticker at a Reachy partner — see the app"
+msgstr ""
+
+msgctxt "scan.camera.title"
+msgid "Camera access needed"
+msgstr ""
+
+msgctxt "scan.camera.body"
+msgid "To scan the QR sticker on the car blocking you, allow camera access."
+msgstr ""
+
+msgctxt "scan.camera.allow"
+msgid "Allow camera"
+msgstr ""
+
+msgctxt "scan.enterVin"
+msgid "Enter the VIN instead"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "scan.hint"
+msgid "Point at the {app} QR on the car blocking you."
+msgstr ""
+
+msgctxt "scan.noQr"
+msgid "No QR? Enter the VIN instead"
+msgstr ""
+
+msgctxt "vin.reasons.badVin"
+msgid "That doesn't look like a full VIN. It's 17 characters, usually on the dashboard or door frame."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "vin.reasons.unknown"
+msgid "That VIN isn't registered with {app}."
+msgstr ""
+
+msgctxt "vin.reasons.inactive"
+msgid "That car isn't active right now."
+msgstr ""
+
+msgctxt "vin.reasons.vinTaken"
+msgid "That VIN is already on another car."
+msgstr ""
+
+msgctxt "vin.reasons.notYourSticker"
+msgid "That car isn't yours."
+msgstr ""
+
+msgctxt "vin.reasons.vinChangeLimit"
+msgid "This car's VIN has already been changed 3 times. To change it again, email support@goreachy.com and we'll update it for you."
+msgstr ""
+
+msgctxt "vin.check.title"
+msgid "Check the VIN"
+msgstr ""
+
+msgctxt "vin.check.message"
+msgid "A VIN is 17 characters (letters and numbers)."
+msgstr ""
+
+msgctxt "vin.errors.couldNotUse"
+msgid "Could not use that VIN"
+msgstr ""
+
+msgctxt "vin.errors.tryAgain"
+msgid "Try again."
+msgstr ""
+
+msgctxt "vin.saved.title"
+msgid "VIN saved"
+msgstr ""
+
+msgctxt "vin.saved.message"
+msgid "Reachers can now reach you by scanning the VIN too."
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "vin.saved.changesLeft"
+msgid "This car's VIN can be changed {count} more time — after that, support can change it."
+msgid_plural "This car's VIN can be changed {count} more times — after that, support can change it."
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "vin.camera.title"
+msgid "Camera access needed"
+msgstr ""
+
+msgctxt "vin.camera.body"
+msgid "To scan the VIN barcode, allow camera access."
+msgstr ""
+
+msgctxt "vin.camera.allow"
+msgid "Allow camera"
+msgstr ""
+
+msgctxt "vin.typeInstead"
+msgid "Type it instead"
+msgstr ""
+
+msgctxt "vin.scanHint"
+msgid "Line up the VIN barcode — on the door frame, dashboard, or printed tag."
+msgstr ""
+
+msgctxt "vin.title.current"
+msgid "Your car's VIN"
+msgstr ""
+
+msgctxt "vin.title.add"
+msgid "Add a VIN backup"
+msgstr ""
+
+msgctxt "vin.title.report"
+msgid "Report by VIN"
+msgstr ""
+
+msgctxt "vin.intro.driver"
+msgid "If your QR gets scratched or is at an awkward angle, a Reacher can still reach you by scanning the VIN. Scan it or type it below."
+msgstr ""
+
+#. Keep as they are: {label}
+msgctxt "vin.intro.driverWithLabel"
+msgid "If your QR gets scratched or is at an awkward angle, a Reacher can still reach you by scanning the VIN on {label}. Scan it or type it below."
+msgstr ""
+
+msgctxt "vin.intro.reporter"
+msgid "QR damaged or hard to reach? Enter the car's VIN — you'll get the same “ask the driver to move” flow."
+msgstr ""
+
+msgctxt "vin.saveChanges"
+msgid "Save changes"
+msgstr ""
+
+msgctxt "vin.scanBarcode"
+msgid "Scan the VIN barcode"
+msgstr ""
+
+msgctxt "vin.format"
+msgid "A VIN is 17 characters — letters and numbers, never I, O or Q."
+msgstr ""
+
+msgctxt "vin.remove.button"
+msgid "Remove VIN"
+msgstr ""
+
+msgctxt "vin.remove.title"
+msgid "Remove VIN?"
+msgstr ""
+
+msgctxt "vin.remove.message"
+msgid "Reachers will only be able to reach you by QR, and the dongle won't match this car until you add it again."
+msgstr ""
+
+msgctxt "vin.changeLimitNote"
+msgid "A car's VIN can be changed 3 times. After that, support@goreachy.com can change it for you."
+msgstr ""
+
+msgctxt "vin.dongleHint"
+msgid "Have an OBD dongle? Plug it into this car and the VIN is read automatically."
+msgstr ""
+
+msgctxt "vin.dongleLink"
+msgid "Connect an OBD dongle"
+msgstr ""
+
+msgctxt "shareCar.refresh"
+msgid "Refresh"
+msgstr ""
+
+msgctxt "shareCar.refreshing"
+msgid "Refreshing…"
+msgstr ""
+
+msgctxt "shareCar.refreshFailed"
+msgid "Couldn't refresh — showing the last list. Check your connection and try again."
+msgstr ""
+
+msgctxt "shareCar.emailField"
+msgid "Their email"
+msgstr ""
+
+msgctxt "shareCar.byPhone"
+msgid "Use a phone number instead"
+msgstr ""
+
+msgctxt "shareCar.byEmail"
+msgid "Use an email address instead"
+msgstr ""
+
+msgctxt "shareCar.inviteSentEmail"
+msgid "We emailed them. Once they open Reachy with this address and accept, the car is shared."
+msgstr ""
+
+msgctxt "shareCar.reasons.emailRequired"
+msgid "Enter a valid email address."
+msgstr ""
+
+msgctxt "shareCar.reasons.tooMany"
+msgid "This car already has 5 invitations waiting. Remove one first."
+msgstr ""
+
+msgctxt "shareCar.reasons.phoneRequired"
+msgid "Enter a valid mobile number."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "shareCar.reasons.notRegistered"
+msgid "That number isn't a {app} account yet — they need to register first."
+msgstr ""
+
+msgctxt "shareCar.reasons.thatsYou"
+msgid "That's your own number."
+msgstr ""
+
+msgctxt "shareCar.reasons.notYourSticker"
+msgid "That car isn't yours."
+msgstr ""
+
+msgctxt "shareCar.enterNumber.title"
+msgid "Enter a number"
+msgstr ""
+
+msgctxt "shareCar.enterNumber.message"
+msgid "The mobile number of the person you want to add."
+msgstr ""
+
+msgctxt "shareCar.errors.couldNotShare"
+msgid "Could not share"
+msgstr ""
+
+msgctxt "shareCar.errors.tryAgain"
+msgid "Try again."
+msgstr ""
+
+msgctxt "shareCar.inviteSent.title"
+msgid "Invite sent"
+msgstr ""
+
+msgctxt "shareCar.inviteSent.message"
+msgid "They’ll see it on their dashboard and can accept to become a responder."
+msgstr ""
+
+msgctxt "shareCar.removeResponder.title"
+msgid "Remove responder?"
+msgstr ""
+
+msgctxt "shareCar.removeResponder.message"
+msgid "They’ll stop getting requests for this car."
+msgstr ""
+
+#. Keep as they are: {car}
+msgctxt "shareCar.title"
+msgid "Share {car}"
+msgstr ""
+
+msgctxt "shareCar.thisCar"
+msgid "this car"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "shareCar.intro"
+msgid "Add someone as a responder — they get this car's requests and you can call each other. They need their own {app} account first."
+msgstr ""
+
+msgctxt "shareCar.phoneField"
+msgid "Their mobile number"
+msgstr ""
+
+msgctxt "shareCar.sendInvite"
+msgid "Send invite"
+msgstr ""
+
+msgctxt "shareCar.responders"
+msgid "Responders"
+msgstr ""
+
+msgctxt "shareCar.status.accepted"
+msgid "Accepted"
+msgstr ""
+
+msgctxt "shareCar.status.pending"
+msgid "Pending"
+msgstr ""
+
+msgctxt "shareCar.noResponders"
+msgid "No responders yet."
+msgstr ""
+
+msgctxt "shareCar.backToCars"
+msgid "Back to my cars"
+msgstr ""
+
+msgctxt "reacher.theirCar"
+msgid "their car"
+msgstr ""
+
+msgctxt "reacher.invalid.inactive"
+msgid "This sticker isn't active anymore."
+msgstr ""
+
+msgctxt "reacher.invalid.unknown"
+msgid "This code isn't recognized."
+msgstr ""
+
+msgctxt "reacher.invalid.body"
+msgid "Nothing to worry about — this just isn't a live sticker."
+msgstr ""
+
+msgctxt "reacher.errors.couldNotSend"
+msgid "Could not send"
+msgstr ""
+
+msgctxt "reacher.errors.tryAgain"
+msgid "Try again."
+msgstr ""
+
+msgctxt "reacher.scanVin"
+msgid "Scan the VIN instead"
+msgstr ""
+
+msgctxt "reacher.title"
+msgid "This driver asked to be reached first."
+msgstr ""
+
+msgctxt "reacher.introBefore"
+msgid "Before you call 311, you can quietly ask them to move "
+msgstr ""
+
+msgctxt "reacher.introAfter"
+msgid ". They get a notification and 30 minutes to respond — no confrontation."
+msgstr ""
+
+msgctxt "reacher.alreadyAsked"
+msgid "Someone's already asked this driver to move. Add your request too, so they know more than one car is blocked."
+msgstr ""
+
+msgctxt "reacher.addMyRequest"
+msgid "Add my request"
+msgstr ""
+
+msgctxt "reacher.askToMove"
+msgid "Ask the driver to move"
+msgstr ""
+
+msgctxt "reacher.anonymous"
+msgid "You stay anonymous to the driver. Allow location so they know which street — they see only the street address."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "reacher.stickerTag"
+msgid "{app} sticker"
+msgstr ""
+
+msgctxt "reacher311.title"
+msgid "No response — here's how to file 311."
+msgstr ""
+
+msgctxt "reacher311.intro"
+msgid "You can file a complaint with the city yourself."
+msgstr ""
+
+msgctxt "reacher311.step1Before"
+msgid "Note the "
+msgstr ""
+
+msgctxt "reacher311.step1Bold"
+msgid "plate"
+msgstr ""
+
+msgctxt "reacher311.step1After"
+msgid ", plus make, model and colour."
+msgstr ""
+
+msgctxt "reacher311.step2Before"
+msgid "Open NYC 311 and file a "
+msgstr ""
+
+msgctxt "reacher311.step2Bold"
+msgid "blocked-driveway"
+msgstr ""
+
+msgctxt "reacher311.step2After"
+msgid " complaint."
+msgstr ""
+
+msgctxt "reacher311.step3Before"
+msgid "If the car already has a ticket, a "
+msgstr ""
+
+msgctxt "reacher311.step3Bold"
+msgid "licensed private tow"
+msgstr ""
+
+msgctxt "reacher311.step3After"
+msgid " is the route."
+msgstr ""
+
+msgctxt "reacher311.open311"
+msgid "Open NYC 311"
+msgstr ""
+
+msgctxt "reacher311.backToDashboard"
+msgid "Back to dashboard"
+msgstr ""
+
+msgctxt "reacher311.guidanceOnly"
+msgid "Guidance only — this doesn't file anything for you."
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "reacher311.steps"
+msgid "{count} step"
+msgid_plural "{count} steps"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "reacherWait.loadError.title"
+msgid "Couldn't load your request"
+msgstr ""
+
+msgctxt "reacherWait.loadError.body"
+msgid "We couldn't reach the network just now. Your request is still active — try again."
+msgstr ""
+
+msgctxt "reacherWait.retry"
+msgid "Retry"
+msgstr ""
+
+msgctxt "reacherWait.closed.resolvedTitle"
+msgid "Resolved — thanks."
+msgstr ""
+
+msgctxt "reacherWait.closed.resolvedBody"
+msgid "The driver acknowledged and the car moved. This request is closed."
+msgstr ""
+
+msgctxt "reacherWait.closed.othersWaiting"
+msgid "Other Reachers this car is blocking are still waiting — the driver still sees their request."
+msgstr ""
+
+msgctxt "reacherWait.closed.mineTitle"
+msgid "Request closed."
+msgstr ""
+
+msgctxt "reacherWait.closed.mineBody"
+msgid "You closed this request. Nothing was sent to the driver."
+msgstr ""
+
+msgctxt "reacherWait.closed.expiredTitle"
+msgid "No answer in time."
+msgstr ""
+
+msgctxt "reacherWait.closed.expiredBody"
+msgid "The driver didn't answer within the window. If the car is still blocking you, you can file 311."
+msgstr ""
+
+msgctxt "reacherWait.closed.escalatedTitle"
+msgid "Passed on to 311."
+msgstr ""
+
+msgctxt "reacherWait.closed.escalatedBody"
+msgid "The driver can't come. Reachy has nothing more to send — 311 is the next step."
+msgstr ""
+
+msgctxt "reacherWait.closed.unconfirmedTitle"
+msgid "This request has closed."
+msgstr ""
+
+msgctxt "reacherWait.closed.unconfirmedBody"
+msgid "The driver said they were coming, but nobody confirmed the car moved, so it closed on its own. If it's still blocking you, you can file 311."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "reacherWait.supportReachy"
+msgid "Support {app}"
+msgstr ""
+
+msgctxt "reacherWait.elapsed.pill"
+msgid "Window passed"
+msgstr ""
+
+msgctxt "reacherWait.elapsed.title"
+msgid "Did the car move?"
+msgstr ""
+
+msgctxt "reacherWait.elapsed.body"
+msgid "The driver said they'd be here by now. If the spot's clear, close this out — otherwise you can still file 311."
+msgstr ""
+
+msgctxt "reacherWait.elapsed.resolved"
+msgid "Yes — it's resolved"
+msgstr ""
+
+msgctxt "reacherWait.elapsed.stillBlocked"
+msgid "Still blocked — file 311"
+msgstr ""
+
+msgctxt "reacherWait.onTheWay.pill"
+msgid "On the way"
+msgstr ""
+
+msgctxt "reacherWait.onTheWay.title"
+msgid "The driver is on their way."
+msgstr ""
+
+#. Keep as they are: {minutes}
+msgctxt "reacherWait.onTheWay.saidMinutes"
+msgid "They said they can be here in about {minutes} min."
+msgstr ""
+
+msgctxt "reacherWait.onTheWay.saidNow"
+msgid "They said they're heading to the car now."
+msgstr ""
+
+#. Keep as they are: {time}
+msgctxt "reacherWait.onTheWay.arriving"
+msgid "Arriving in {time}"
+msgstr ""
+
+msgctxt "reacherWait.onTheWay.markResolved"
+msgid "Mark resolved"
+msgstr ""
+
+msgctxt "reacherWait.onTheWay.stillBlocked"
+msgid "Still blocked? File 311"
+msgstr ""
+
+msgctxt "reacherWait.onTheWay.arrivingLabel"
+msgid "Arriving in"
+msgstr ""
+
+msgctxt "reacherWait.waiting.pill"
+msgid "Waiting"
+msgstr ""
+
+msgctxt "reacherWait.waiting.title"
+msgid "Message sent — waiting for a reply"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "reacherWait.waiting.others"
+msgid "You're one of {count} people this car is blocking. Closing your request won't cancel theirs."
+msgid_plural "You're one of {count} people this car is blocking. Closing your request won't cancel theirs."
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "reacherWait.waiting.opened"
+msgid "✓ Driver opened it"
+msgstr ""
+
+msgctxt "reacherWait.waiting.notOpened"
+msgid "Waiting for the driver to open it…"
+msgstr ""
+
+msgctxt "reacherWait.waiting.noLongerNeeded"
+msgid "No longer needed"
+msgstr ""
+
+msgctxt "reacherWait.waiting.openedPlain"
+msgid "Driver opened it"
+msgstr ""
+
+msgctxt "respond.pickTime.title"
+msgid "Pick a time"
+msgstr ""
+
+msgctxt "respond.pickTime.message"
+msgid "Choose an option or enter minutes."
+msgstr ""
+
+msgctxt "respond.noConnection.title"
+msgid "No connection"
+msgstr ""
+
+msgctxt "respond.noConnection.message"
+msgid "We couldn't send that just now — check your connection and try again."
+msgstr ""
+
+msgctxt "respond.couldNotSend.title"
+msgid "Could not send"
+msgstr ""
+
+msgctxt "respond.couldNotSend.message"
+msgid "This request may have changed — refreshing."
+msgstr ""
+
+msgctxt "respond.loadError.title"
+msgid "Couldn't load this request"
+msgstr ""
+
+msgctxt "respond.loadError.body"
+msgid "We couldn't reach the network just now. Try again."
+msgstr ""
+
+msgctxt "respond.retry"
+msgid "Retry"
+msgstr ""
+
+msgctxt "respond.backToDashboard"
+msgid "Back to dashboard"
+msgstr ""
+
+msgctxt "respond.closed.title"
+msgid "This request has closed."
+msgstr ""
+
+msgctxt "respond.closed.body"
+msgid "The 30-minute window passed, or the Reacher no longer needs you — so it closed on its own. If you've already moved the car, you're all set."
+msgstr ""
+
+msgctxt "respond.notYours.title"
+msgid "This request is for another account."
+msgstr ""
+
+msgctxt "respond.notYours.body"
+msgid "Only the driver of this car, or someone it's shared with, can answer it. Sign in with that account."
+msgstr ""
+
+msgctxt "respond.done.movedTitle"
+msgid "Thanks for moving fast."
+msgstr ""
+
+msgctxt "respond.done.markedTitle"
+msgid "Marked as moved. Thank you."
+msgstr ""
+
+msgctxt "respond.done.movedBody"
+msgid "You just saved a neighbor a long wait — and yourself a ticket. The request is closed."
+msgstr ""
+
+msgctxt "respond.done.markedBody"
+msgid "The request is closed. You're back to idle."
+msgstr ""
+
+msgctxt "respond.done.cantTitle"
+msgid "Got it — they've been told."
+msgstr ""
+
+msgctxt "respond.done.cantBody"
+msgid "You can't come, so the Reacher was shown how to file 311. This request is closed."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "respond.supportReachy"
+msgid "Support {app}"
+msgstr ""
+
+msgctxt "respond.moving.pill"
+msgid "On the way"
+msgstr ""
+
+msgctxt "respond.moving.title"
+msgid "They've been told you're on the way."
+msgstr ""
+
+msgctxt "respond.moving.body"
+msgid "No rush beyond the window — just head to the car when you can."
+msgstr ""
+
+msgctxt "respond.moving.moved"
+msgid "I've moved it"
+msgstr ""
+
+msgctxt "respond.activePill"
+msgid "Active"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "respond.needsMoved"
+msgid "Someone needs your car moved."
+msgid_plural "{count} people need your car moved."
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {count}
+msgctxt "respond.blocking"
+msgid "Your car is blocking {count} person right now."
+msgid_plural "Your car is blocking {count} people right now."
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {time}
+msgctxt "respond.windowCloses"
+msgid "Window closes in {time}"
+msgstr ""
+
+msgctxt "respond.howLong"
+msgid "How long until you can move it?"
+msgstr ""
+
+msgctxt "respond.movingNow"
+msgid "Moving it now"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "respond.inMinutes"
+msgid "In {count} minute"
+msgid_plural "In {count} minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "respond.enterMinutes"
+msgid "Or enter minutes"
+msgstr ""
+
+msgctxt "respond.cantCome"
+msgid "I can't come — file 311"
+msgstr ""
+
+msgctxt "respond.submit"
+msgid "Submit reply"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "respond.reachersWaiting"
+msgid "{count} Reacher waiting"
+msgid_plural "{count} Reachers waiting"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "respond.windowLabel"
+msgid "Window closes in"
+msgstr ""
+
+msgctxt "history.title"
+msgid "History"
+msgstr ""
+
+msgctxt "history.roadside"
+msgid "Roadside requests"
+msgstr ""
+
+msgctxt "history.intro"
+msgid "Past requests for your cars."
+msgstr ""
+
+msgctxt "history.empty"
+msgid "No past requests yet."
+msgstr ""
+
+msgctxt "history.status.resolved"
+msgid "Resolved"
+msgstr ""
+
+msgctxt "history.status.noLongerNeeded"
+msgid "No longer needed"
+msgstr ""
+
+msgctxt "history.status.filed311"
+msgid "Filed 311"
+msgstr ""
+
+msgctxt "history.status.expired"
+msgid "Expired"
+msgstr ""
+
+msgctxt "history.status.closed"
+msgid "closed"
+msgstr ""
+
+msgctxt "history.carFallback"
+msgid "car"
+msgstr ""
+
+#. Keep as they are: {place}
+msgctxt "history.at"
+msgid "at {place}"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "history.closedCount"
+msgid "Closed · {count}"
+msgstr ""
+
+msgctxt "wallet.shipping"
+msgid "Shipping"
+msgstr ""
+
+msgctxt "wallet.errors.usOnly"
+msgid "We ship within the US only for now."
+msgstr ""
+
+msgctxt "wallet.errors.unavailable"
+msgid "Payments are not available in this version of the app."
+msgstr ""
+
+msgctxt "wallet.errors.failed"
+msgid "The payment did not go through."
+msgstr ""
+
+msgctxt "wallet.errors.notCharged"
+msgid "The payment did not go through. You were not charged."
+msgstr ""
+
+msgctxt "wallet.errors.bankDeclined"
+msgid "Your bank did not confirm the payment."
+msgstr ""
+
+msgctxt "tips.tier.neighbor"
+msgid "Neighbor"
+msgstr ""
+
+msgctxt "tips.tier.supporter"
+msgid "Supporter"
+msgstr ""
+
+msgctxt "tips.tier.contributor"
+msgid "Contributor"
+msgstr ""
+
+msgctxt "tips.appStore"
+msgid "the App Store"
+msgstr ""
+
+msgctxt "tips.errors.unavailable"
+msgid "Payments are not available in this version of the app."
+msgstr ""
+
+msgctxt "tips.errors.failed"
+msgid "The payment did not go through."
+msgstr ""
+
+#. Keep as they are: {amount}
+msgctxt "tips.received"
+msgid "● {amount} RECEIVED"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "tips.thanks.title"
+msgid "Thank you. You just kept {app} free for someone else."
+msgstr ""
+
+msgctxt "tips.thanks.body"
+msgid "Next time a driver blocks you in, we'll be right here."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "tips.title"
+msgid "Help us keep {app} free"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "tips.body"
+msgid "We're on a mission to keep reaching drivers free, forever. If {app} saved you a call to 311, chip in and help us grow."
+msgstr ""
+
+msgctxt "tips.a11y.amount"
+msgid "Support amount"
+msgstr ""
+
+msgctxt "tips.a11y.otherAmount"
+msgid "Other amount"
+msgstr ""
+
+msgctxt "tips.a11y.otherAmounts"
+msgid "Other amounts"
+msgstr ""
+
+msgctxt "tips.other"
+msgid "Other"
+msgstr ""
+
+msgctxt "tips.chooseAmount"
+msgid "Choose your amount"
+msgstr ""
+
+#. Keep as they are: {price}
+msgctxt "tips.supportWith"
+msgid "Support with {price}"
+msgstr ""
+
+msgctxt "tips.fine.web"
+msgid "One-time payment on our secure Stripe page — Apple Pay, Google Pay or card. Nothing to cancel."
+msgstr ""
+
+#. Keep as they are: {store}
+msgctxt "tips.fine.store"
+msgid "One-time payment through {store}. Nothing to cancel."
+msgstr ""
+
+msgctxt "tips.notNow"
+msgid "Not now"
+msgstr ""
+
+msgctxt "curbRules.kind.cleaning"
+msgid "Street cleaning"
+msgstr ""
+
+msgctxt "curbRules.kind.nopark"
+msgid "No parking"
+msgstr ""
+
+msgctxt "curbRules.kind.nostand"
+msgid "No standing"
+msgstr ""
+
+msgctxt "curbRules.kind.nostop"
+msgid "No stopping"
+msgstr ""
+
+msgctxt "curbRules.kind.commercial"
+msgid "Commercial vehicles only"
+msgstr ""
+
+msgctxt "curbRules.kind.meter"
+msgid "Paid parking"
+msgstr ""
+
+msgctxt "curbRules.side.N"
+msgid "North side"
+msgstr ""
+
+msgctxt "curbRules.side.S"
+msgid "South side"
+msgstr ""
+
+msgctxt "curbRules.side.E"
+msgid "East side"
+msgstr ""
+
+msgctxt "curbRules.side.W"
+msgid "West side"
+msgstr ""
+
+msgctxt "curbRules.sideLower.N"
+msgid "north side"
+msgstr ""
+
+msgctxt "curbRules.sideLower.S"
+msgid "south side"
+msgstr ""
+
+msgctxt "curbRules.sideLower.E"
+msgid "east side"
+msgstr ""
+
+msgctxt "curbRules.sideLower.W"
+msgid "west side"
+msgstr ""
+
+msgctxt "curbRules.dayShort.sun"
+msgid "Sun"
+msgstr ""
+
+msgctxt "curbRules.dayShort.mon"
+msgid "Mon"
+msgstr ""
+
+msgctxt "curbRules.dayShort.tue"
+msgid "Tue"
+msgstr ""
+
+msgctxt "curbRules.dayShort.wed"
+msgid "Wed"
+msgstr ""
+
+msgctxt "curbRules.dayShort.thu"
+msgid "Thu"
+msgstr ""
+
+msgctxt "curbRules.dayShort.fri"
+msgid "Fri"
+msgstr ""
+
+msgctxt "curbRules.dayShort.sat"
+msgid "Sat"
+msgstr ""
+
+msgctxt "curbRules.dayLong.sun"
+msgid "Sunday"
+msgstr ""
+
+msgctxt "curbRules.dayLong.mon"
+msgid "Monday"
+msgstr ""
+
+msgctxt "curbRules.dayLong.tue"
+msgid "Tuesday"
+msgstr ""
+
+msgctxt "curbRules.dayLong.wed"
+msgid "Wednesday"
+msgstr ""
+
+msgctxt "curbRules.dayLong.thu"
+msgid "Thursday"
+msgstr ""
+
+msgctxt "curbRules.dayLong.fri"
+msgid "Friday"
+msgstr ""
+
+msgctxt "curbRules.dayLong.sat"
+msgid "Saturday"
+msgstr ""
+
+msgctxt "curbRules.month.jan"
+msgid "Jan"
+msgstr ""
+
+msgctxt "curbRules.month.feb"
+msgid "Feb"
+msgstr ""
+
+msgctxt "curbRules.month.mar"
+msgid "Mar"
+msgstr ""
+
+msgctxt "curbRules.month.apr"
+msgid "Apr"
+msgstr ""
+
+msgctxt "curbRules.month.may"
+msgid "May"
+msgstr ""
+
+msgctxt "curbRules.month.jun"
+msgid "Jun"
+msgstr ""
+
+msgctxt "curbRules.month.jul"
+msgid "Jul"
+msgstr ""
+
+msgctxt "curbRules.month.aug"
+msgid "Aug"
+msgstr ""
+
+msgctxt "curbRules.month.sep"
+msgid "Sep"
+msgstr ""
+
+msgctxt "curbRules.month.oct"
+msgid "Oct"
+msgstr ""
+
+msgctxt "curbRules.month.nov"
+msgid "Nov"
+msgstr ""
+
+msgctxt "curbRules.month.dec"
+msgid "Dec"
+msgstr ""
+
+#. Keep as they are: {day} {month}
+msgctxt "curbRules.dateShort"
+msgid "{month} {day}"
+msgstr ""
+
+#. Keep as they are: {day} {month} {year}
+msgctxt "curbRules.dateShortYear"
+msgid "{month} {day}, {year}"
+msgstr ""
+
+msgctxt "curbRules.everyDay"
+msgid "Every day"
+msgstr ""
+
+#. Keep as they are: {from} {to}
+msgctxt "curbRules.dayRange"
+msgid "{from}–{to}"
+msgstr ""
+
+msgctxt "curbRules.daysAnd"
+msgid " & "
+msgstr ""
+
+msgctxt "curbRules.midnight"
+msgid "midnight"
+msgstr ""
+
+msgctxt "curbRules.noon"
+msgid "noon"
+msgstr ""
+
+#. Keep as they are: {time}
+msgctxt "curbRules.timeAm"
+msgid "{time} AM"
+msgstr ""
+
+#. Keep as they are: {time}
+msgctxt "curbRules.timePm"
+msgid "{time} PM"
+msgstr ""
+
+#. Keep as they are: {time}
+msgctxt "curbRules.timeShortAm"
+msgid "{time}a"
+msgstr ""
+
+#. Keep as they are: {time}
+msgctxt "curbRules.timeShortPm"
+msgid "{time}p"
+msgstr ""
+
+msgctxt "curbRules.ruleAnytime"
+msgid "anytime"
+msgstr ""
+
+#. Keep as they are: {days}
+msgctxt "curbRules.ruleAllDay"
+msgid "{days}, all day"
+msgstr ""
+
+#. Keep as they are: {days} {from} {to}
+msgctxt "curbRules.ruleWindow"
+msgid "{days} {from}–{to}"
+msgstr ""
+
+#. Keep as they are: {hours} {rule}
+msgctxt "curbRules.ruleMax"
+msgid "{rule} ({hours} h max)"
+msgstr ""
+
+#. Keep as they are: {rule} {when}
+msgctxt "curbRules.ruleLine"
+msgid "{rule} · {when}"
+msgstr ""
+
+#. Keep as they are: {text}
+msgctxt "curbRules.ruleSeasonal"
+msgid "{text} (seasonal)"
+msgstr ""
+
+#. Keep as they are: {rule}
+msgctxt "curbRules.parkNo"
+msgid "No parking now — {rule}"
+msgstr ""
+
+#. Keep as they are: {rule} {time}
+msgctxt "curbRules.parkSoon"
+msgid "You can park — {rule} starts in {time}"
+msgstr ""
+
+msgctxt "curbRules.parkPaid"
+msgid "Paid parking now"
+msgstr ""
+
+#. Keep as they are: {hours}
+msgctxt "curbRules.parkPaidMax"
+msgid "Paid parking now · {hours} h max"
+msgstr ""
+
+msgctxt "curbRules.parkFree"
+msgid "You can park here now"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "curbRules.inMinutes"
+msgid "{count} min"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "curbRules.inHours"
+msgid "{count} h"
+msgstr ""
+
+msgctxt "curbRules.cleaningNow"
+msgid "Street cleaning now"
+msgstr ""
+
+msgctxt "curbRules.noCleaningWeek"
+msgid "No street cleaning this week"
+msgstr ""
+
+#. Keep as they are: {when}
+msgctxt "curbRules.nextCleaning"
+msgid "Next street cleaning: {when}"
+msgstr ""
+
+#. Keep as they are: {time}
+msgctxt "curbRules.whenToday"
+msgid "today {time}"
+msgstr ""
+
+#. Keep as they are: {time}
+msgctxt "curbRules.whenTomorrow"
+msgid "tomorrow {time}"
+msgstr ""
+
+#. Keep as they are: {day} {time}
+msgctxt "curbRules.whenDay"
+msgid "{day} {time}"
+msgstr ""
+
+#. Keep as they are: {count} {when}
+msgctxt "curbRules.whenInMin"
+msgid "{when} (in {count} min)"
+msgstr ""
+
+#. Keep as they are: {count} {when}
+msgctxt "curbRules.whenInHours"
+msgid "{when} (in {count} h)"
+msgstr ""
+
+#. Keep as they are: {from} {to}
+msgctxt "curbRules.cleanToday"
+msgid "TODAY {from}–{to}"
+msgstr ""
+
+#. Keep as they are: {days} {from} {to}
+msgctxt "curbRules.cleanDays"
+msgid "{days} {from}–{to}"
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "curbRules.offCleaning"
+msgid "Street cleaning suspended today — {name}. Other signs still apply."
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "curbRules.offCleaningMeters"
+msgid "Street cleaning and parking meters suspended today — {name}. Other signs still apply."
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "curbRules.offMeters"
+msgid "Parking meters suspended today — {name}. Other signs still apply."
+msgstr ""
+
+msgctxt "curbRules.cleanOffToday"
+msgid "SUSPENDED TODAY"
+msgstr ""
+
+msgctxt "curbRules.offWhySnow"
+msgid "snow operations"
+msgstr ""
+
+msgctxt "curbRules.offWhyEmergency"
+msgid "a city emergency"
+msgstr ""
+
+msgctxt "mapLayers.groups.parking"
+msgid "Parking"
+msgstr ""
+
+msgctxt "mapLayers.groups.gettingAround"
+msgid "Getting around"
+msgstr ""
+
+msgctxt "mapLayers.labels.live"
+msgid "Live Parking"
+msgstr ""
+
+msgctxt "mapLayers.labels.signs"
+msgid "Street cleaning & signs"
+msgstr ""
+
+msgctxt "mapLayers.labels.hydrants"
+msgid "Fire hydrants"
+msgstr ""
+
+msgctxt "mapLayers.labels.closures"
+msgid "Construction closures"
+msgstr ""
+
+msgctxt "mapLayers.labels.openstreets"
+msgid "Open Streets"
+msgstr ""
+
+msgctxt "mapLayers.labels.citibike"
+msgid "Citi Bike"
+msgstr ""
+
+msgctxt "mapLayers.labels.bikelanes"
+msgid "Bike lanes"
+msgstr ""
+
+msgctxt "mapLayers.labels.restrooms"
+msgid "Public restrooms"
+msgstr ""
+
+msgctxt "mapLayers.labels.evchargers"
+msgid "EV chargers"
+msgstr ""
+
+msgctxt "mapLayers.labels.busstops"
+msgid "Bus stops"
+msgstr ""
+
+msgctxt "mapLayers.labels.me"
+msgid "My location"
+msgstr ""
+
+msgctxt "mapLayers.labels.help"
+msgid "Needs a hand"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "mapLayers.subs.live"
+msgid "Spots other {app} drivers just left"
+msgstr ""
+
+msgctxt "mapLayers.subs.signs"
+msgid "Can I park here right now?"
+msgstr ""
+
+msgctxt "mapLayers.subs.hydrants"
+msgid "No parking within 15 ft"
+msgstr ""
+
+msgctxt "mapLayers.subs.closures"
+msgid "Blocks closed for street work, with dates"
+msgstr ""
+
+msgctxt "mapLayers.subs.openstreets"
+msgid "Closed to cars at set hours"
+msgstr ""
+
+msgctxt "mapLayers.subs.citibike"
+msgid "Live bikes and free docks"
+msgstr ""
+
+msgctxt "mapLayers.subs.bikelanes"
+msgid "Protected and painted lanes"
+msgstr ""
+
+msgctxt "mapLayers.subs.restrooms"
+msgid "Open now, accessible, changing tables"
+msgstr ""
+
+msgctxt "mapLayers.subs.evchargers"
+msgid "Public chargers: fast or Level 2, plugs, network"
+msgstr ""
+
+msgctxt "mapLayers.subs.busstops"
+msgid "Where cars cannot stop or stand"
+msgstr ""
+
+msgctxt "mapLayers.subs.me"
+msgid "The blue dot. Off, you see where the car was put."
+msgstr ""
+
+msgctxt "mapLayers.subs.help"
+msgid "Drivers nearby who asked for a hand"
+msgstr ""
+
+msgctxt "mapLayers.coming.filmShoots"
+msgid "Film shoots holding parking"
+msgstr ""
+
+msgctxt "mapLayers.coming.mechanics"
+msgid "Mechanics"
+msgstr ""
+
+msgctxt "mapLayers.title"
+msgid "Map layers"
+msgstr ""
+
+msgctxt "mapLayers.closeSheet"
+msgid "Close map layers"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "mapLayers.shareNote"
+msgid "Live Parking works by sharing: when you leave a spot, it's shown to other {app} drivers anonymously — only the spot, never who you are — and disappears after 15 minutes."
+msgstr ""
+
+msgctxt "mapLayers.defaultView"
+msgid "Your default view"
+msgstr ""
+
+msgctxt "mapLayers.nothingOn"
+msgid "Nothing on"
+msgstr ""
+
+#. Keep as they are: {app} {layers}
+msgctxt "mapLayers.factoryDefault"
+msgid "{layers} ({app} default)"
+msgstr ""
+
+msgctxt "mapLayers.opensLikeThis"
+msgid "The map opens like this every time."
+msgstr ""
+
+msgctxt "mapLayers.resetDefault"
+msgid "Reset to default"
+msgstr ""
+
+msgctxt "mapLayers.saveDefault"
+msgid "Save as my default"
+msgstr ""
+
+msgctxt "mapLayers.comingNext"
+msgid "Coming next"
+msgstr ""
+
+msgctxt "mapLayers.ageLabel.fresh"
+msgid "Just freed"
+msgstr ""
+
+msgctxt "mapLayers.ageLabel.maybe"
+msgid "May be free"
+msgstr ""
+
+msgctxt "mapLayers.ageLabel.stale"
+msgid "Probably taken"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "mapLayers.ageText.fresh"
+msgid "A {app} driver left this spot moments ago."
+msgstr ""
+
+msgctxt "mapLayers.ageText.maybe"
+msgid "Freed a few minutes ago. Someone may have taken it."
+msgstr ""
+
+msgctxt "mapLayers.ageText.stale"
+msgid "Freed a while ago, most likely gone."
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "mapLayers.chargerFast"
+msgid "{count} fast (DC)"
+msgid_plural "{count} fast (DC)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {count}
+msgctxt "mapLayers.chargerLevel2"
+msgid "{count} Level 2"
+msgid_plural "{count} Level 2"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {count}
+msgctxt "mapLayers.chargerLevel1"
+msgid "{count} Level 1"
+msgid_plural "{count} Level 1"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "mapLayers.portsNotListed"
+msgid "Ports not listed"
+msgstr ""
+
+#. Keep as they are: {day} {from} {to}
+msgctxt "mapLayers.openStreetDay"
+msgid "{day} {from}–{to}"
+msgstr ""
+
+msgctxt "mapLayers.a11yClosure"
+msgid "Street closed for construction"
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "mapLayers.a11yRestroom"
+msgid "Restroom: {name}"
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "mapLayers.a11yBusStop"
+msgid "Bus stop: {name}"
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "mapLayers.a11yCharger"
+msgid "EV charger: {name}"
+msgstr ""
+
+#. Keep as they are: {name}
+msgctxt "mapLayers.a11yChargerFast"
+msgid "EV charger: {name}, fast"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "mapLayers.a11yCitiBike"
+msgid "Citi Bike: {count} bikes"
+msgid_plural "Citi Bike: {count} bikes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {age}
+msgctxt "mapLayers.a11ySpot"
+msgid "Parking spot: {age}"
+msgstr ""
+
+msgctxt "featureCard.park.free"
+msgid "Free"
+msgstr ""
+
+msgctxt "featureCard.park.paid"
+msgid "Meter (paid)"
+msgstr ""
+
+msgctxt "featureCard.park.soon"
+msgid "Free for now"
+msgstr ""
+
+msgctxt "featureCard.park.no"
+msgid "No parking"
+msgstr ""
+
+msgctxt "featureCard.rightHere"
+msgid "right here"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "featureCard.minWalk"
+msgid "{count} min walk"
+msgid_plural "{count} min walk"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "featureCard.justNow"
+msgid "just now"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "featureCard.minAgo"
+msgid "{count} min ago"
+msgid_plural "{count} min ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {age} {ago}
+msgctxt "featureCard.agePill"
+msgid "{age} · {ago}"
+msgstr ""
+
+#. Keep as they are: {side} {street}
+msgctxt "featureCard.spotTitle"
+msgid "{street} · {side}"
+msgstr ""
+
+msgctxt "featureCard.parkingSpot"
+msgid "Parking spot"
+msgstr ""
+
+#. Keep as they are: {from} {to}
+msgctxt "featureCard.between"
+msgid "between {from} and {to}"
+msgstr ""
+
+msgctxt "featureCard.parkingNow"
+msgid "Parking now"
+msgstr ""
+
+msgctxt "featureCard.checkSign"
+msgid "Check the sign"
+msgstr ""
+
+msgctxt "featureCard.nextCleaning"
+msgid "Next street cleaning"
+msgstr ""
+
+msgctxt "featureCard.noneThisWeek"
+msgid "None this week"
+msgstr ""
+
+msgctxt "featureCard.now"
+msgid "Now"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "featureCard.sharedNote"
+msgid "Shared anonymously by a {app} driver who just left. Always check the posted signs."
+msgstr ""
+
+#. Keep as they are: {age} {app}
+msgctxt "featureCard.sharedNoteAge"
+msgid "{age} Shared anonymously by a {app} driver who just left. Always check the posted signs."
+msgstr ""
+
+msgctxt "featureCard.directions"
+msgid "Directions"
+msgstr ""
+
+msgctxt "featureCard.taken"
+msgid "It's taken"
+msgstr ""
+
+msgctxt "featureCard.streetWork"
+msgid "Street work"
+msgstr ""
+
+msgctxt "featureCard.closedNow"
+msgid "Closed for street work now"
+msgstr ""
+
+#. Keep as they are: {date}
+msgctxt "featureCard.closing"
+msgid "Closing {date}"
+msgstr ""
+
+#. Keep as they are: {from} {to}
+msgctxt "featureCard.dateRange"
+msgid "{from} – {to}"
+msgstr ""
+
+msgctxt "featureCard.closureNote"
+msgid "Parking on a closed block can get you towed. Work dates can change — look for temporary signs."
+msgstr ""
+
+msgctxt "featureCard.openStreet"
+msgid "Open Street"
+msgstr ""
+
+msgctxt "featureCard.closedToCarsNow"
+msgid "Closed to cars right now"
+msgstr ""
+
+#. Keep as they are: {hours}
+msgctxt "featureCard.closedToCarsToday"
+msgid "Closed to cars today {hours}"
+msgstr ""
+
+msgctxt "featureCard.openToCarsToday"
+msgid "Open to cars today"
+msgstr ""
+
+msgctxt "featureCard.hoursNotListed"
+msgid "Hours not listed"
+msgstr ""
+
+#. Keep as they are: {date} {org}
+msgctxt "featureCard.runBy"
+msgid "Run by {org}. Until {date}."
+msgstr ""
+
+msgctxt "featureCard.operational"
+msgid "Operational"
+msgstr ""
+
+msgctxt "featureCard.notOperational"
+msgid "Not operational"
+msgstr ""
+
+msgctxt "featureCard.changingTable"
+msgid "Changing table"
+msgstr ""
+
+msgctxt "featureCard.walkThere"
+msgid "Walk there"
+msgstr ""
+
+#. Keep as they are: {plugs}
+msgctxt "featureCard.plugs"
+msgid "Plugs: {plugs}"
+msgstr ""
+
+msgctxt "featureCard.chargerNote"
+msgid "Public charger list, refreshed daily. Free ports aren't live — check the network's app."
+msgstr ""
+
+msgctxt "featureCard.busStop"
+msgid "Bus stop"
+msgstr ""
+
+msgctxt "featureCard.busStopNoStanding"
+msgid "No standing here"
+msgstr ""
+
+msgctxt "featureCard.busStopNote"
+msgid "Cars cannot stop or stand at a bus stop, even for a minute. Look for the sign on the pole."
+msgstr ""
+
+#. Keep as they are: {date}
+msgctxt "featureCard.chargerNoteChecked"
+msgid "Public charger list, refreshed daily · last confirmed {date}. Free ports aren't live — check the network's app."
+msgstr ""
+
+msgctxt "featureCard.driveThere"
+msgid "Drive there"
+msgstr ""
+
+msgctxt "featureCard.citiBike"
+msgid "Citi Bike"
+msgstr ""
+
+msgctxt "featureCard.bikes"
+msgid "Bikes"
+msgstr ""
+
+#. Keep as they are: {bikes} {ebikes}
+msgctxt "featureCard.bikesWithE"
+msgid "{bikes} ({ebikes} e-bikes)"
+msgstr ""
+
+msgctxt "featureCard.freeDocks"
+msgid "Free docks"
+msgstr ""
+
+msgctxt "featureCard.notRenting"
+msgid "Station not renting right now"
+msgstr ""
+
+msgctxt "featureCard.liveCount"
+msgid "Live count, updated every minute."
+msgstr ""
+
+#. Keep as they are: {side} {street}
+msgctxt "autopark.where"
+msgid "{street} ({side})"
+msgstr ""
+
+msgctxt "autopark.askHere"
+msgid "Did you park here?"
+msgstr ""
+
+#. Keep as they are: {street}
+msgctxt "autopark.askOn"
+msgid "Did you park on {street}?"
+msgstr ""
+
+msgctxt "autopark.yesParked"
+msgid "Yes, I parked"
+msgstr ""
+
+msgctxt "autopark.watchingTitle"
+msgid "Watching for parking"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "autopark.watchingBody"
+msgid "{app} asks \"Did you park here?\" when you stop driving."
+msgstr ""
+
+msgctxt "autopark.bodyCheckRemind"
+msgid "Tap to see the spot on the map. Yes saves it and we'll remind you before street cleaning."
+msgstr ""
+
+msgctxt "autopark.bodyCheckSave"
+msgid "Tap to see the spot on the map. Yes saves where your car is."
+msgstr ""
+
+msgctxt "autopark.lostTitle"
+msgid "Did you park?"
+msgstr ""
+
+msgctxt "autopark.lostBody"
+msgid "Reachy stopped getting your location while you were driving. Tap to check where it last saw your car."
+msgstr ""
+
+msgctxt "autopark.movedTitle"
+msgid "Did your car move?"
+msgstr ""
+
+msgctxt "autopark.movedBody"
+msgid "You seem to be driving away from where your car was parked, so its reminders are off. Still there? Open the car and tap “Still parked here”."
+msgstr ""
+
+#. Keep as they are: {side} {street}
+msgctxt "parked.where"
+msgid "{street} ({side})"
+msgstr ""
+
+msgctxt "parked.inOneHour"
+msgid "Street cleaning in 1 hour"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "parked.inMinutes"
+msgid "Street cleaning in {count} minute"
+msgid_plural "Street cleaning in {count} minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {street} {time}
+msgctxt "parked.moveBefore"
+msgid "Move your car on {street} before {time}."
+msgstr ""
+
+msgctxt "parked.notThereAnymore"
+msgid "Not parked there anymore"
+msgstr ""
+
+msgctxt "parked.showMyCar"
+msgid "Show my car"
+msgstr ""
+
+#. Keep as they are: {when}
+msgctxt "parked.savedAt"
+msgid "You parked here {when}."
+msgstr ""
+
+msgctxt "parked.noMoveTitle"
+msgid "No need to move today"
+msgstr ""
+
+#. Keep as they are: {name} {street}
+msgctxt "parked.noMoveBody"
+msgid "Street cleaning suspended for {name} — {street}. Other signs still apply."
+msgstr ""
+
+#. Keep as they are: {time}
+msgctxt "parked.checkTitle"
+msgid "Street cleaning at {time}? Check the sign"
+msgstr ""
+
+#. Keep as they are: {street} {time}
+msgctxt "parked.checkBodyLine"
+msgid "Our map shows street cleaning on {street} at {time}, but we are not sure this curb line matches the signs. Check the posted sign."
+msgstr ""
+
+#. Keep as they are: {street} {time}
+msgctxt "parked.checkBodyAuto"
+msgid "Our map shows street cleaning on {street} at {time}. Your car was saved automatically, so check it is on that curb and read the posted sign."
+msgstr ""
+
+#. Keep as they are: {street}
+msgctxt "parked.doubleAskTitle"
+msgid "Street cleaning started on {street}"
+msgstr ""
+
+#. Keep as they are: {count} {time}
+msgctxt "parked.doubleAskBody"
+msgid "Double-parked while the sweeper passes? Tap “Yes” and we'll remind you {count} minutes before it ends at {time}."
+msgstr ""
+
+msgctxt "parked.doubleYes"
+msgid "Yes, double-parked"
+msgstr ""
+
+#. Keep as they are: {time}
+msgctxt "parked.backTitle"
+msgid "Park back now — cleaning ends at {time}"
+msgstr ""
+
+#. Keep as they are: {count} {street}
+msgctxt "parked.backBody"
+msgid "Street cleaning on {street} ends in {count} minutes. Move back to the curb while there's still room."
+msgstr ""
+
+msgctxt "parked.cleaningNowTitle"
+msgid "Street cleaning is on here now"
+msgstr ""
+
+#. Keep as they are: {end} {street}
+msgctxt "parked.cleaningNowBody"
+msgid "{street}: cleaning until {end}. Move your car now to avoid a ticket."
+msgstr ""
+
+#. Keep as they are: {end} {street}
+msgctxt "parked.cleaningNowBodyAuto"
+msgid "{street}: the map shows cleaning until {end}. Is your car on this side? If yes, move it now. If not, fix the pin on the Map."
+msgstr ""
+
+#. Keep as they are: {time}
+msgctxt "parked.cleaningSoonTitle"
+msgid "Street cleaning starts at {time}"
+msgstr ""
+
+#. Keep as they are: {end} {street} {time}
+msgctxt "parked.cleaningSoonBody"
+msgid "{street}: cleaning {time}–{end}. Move your car before {time}."
+msgstr ""
+
+#. Keep as they are: {street} {time}
+msgctxt "parked.cleaningSoonBodyAuto"
+msgid "{street}: the map shows cleaning from {time}. Is your car on this side? If yes, move it before {time}. If not, fix the pin on the Map."
+msgstr ""
+
+msgctxt "parked.cleaningCheckSign"
+msgid "Check the posted sign."
+msgstr ""
+
+#. Keep as they are: {street}
+msgctxt "parked.cleaningNowAsk"
+msgid "Are you parked on {street}? Street cleaning is on now"
+msgstr ""
+
+#. Keep as they are: {street} {time}
+msgctxt "parked.cleaningSoonAsk"
+msgid "Are you parked on {street}? Street cleaning starts at {time}"
+msgstr ""
+
+msgctxt "parked.whichSideTitle"
+msgid "Which side is your car on?"
+msgstr ""
+
+#. Keep as they are: {end} {otherSide} {side} {street}
+msgctxt "parked.whichSideNowBody"
+msgid "Saved on the {side} of {street}. The {otherSide} is being cleaned now, until {end}. If your car is there, move it and fix the pin on the Map."
+msgstr ""
+
+#. Keep as they are: {otherSide} {side} {street} {time}
+msgctxt "parked.whichSideSoonBody"
+msgid "Saved on the {side} of {street}. Street cleaning starts on the {otherSide} at {time}. If your car is there, move it before then and fix the pin on the Map."
+msgstr ""
+
+msgctxt "curb.putOnCurbTitle"
+msgid "Put it on a curb line"
+msgstr ""
+
+msgctxt "curb.putOnCurbBody"
+msgid "Drop your car on the coloured line along the curb where you parked."
+msgstr ""
+
+msgctxt "curb.hydrantTitle"
+msgid "Fire hydrant"
+msgstr ""
+
+msgctxt "curb.hydrantBody"
+msgid "Your car looks to be within 15 feet of a hydrant. That is a ticket at any time — please move it."
+msgstr ""
+
+msgctxt "curb.busStopTitle"
+msgid "Bus stop"
+msgstr ""
+
+msgctxt "curb.busStopBody"
+msgid "Your car looks to be at a bus stop. Standing there can be a ticket — please move it."
+msgstr ""
+
+#. Keep as they are: {where}
+msgctxt "curb.busStopBodyAt"
+msgid "Your car looks to be at the bus stop at {where}. Standing there can be a ticket — please move it."
+msgstr ""
+
+msgctxt "curb.preciseTitle"
+msgid "Turn on Precise Location"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "curb.preciseBody"
+msgid "{app} only gets your approximate location, so the pin can land a few blocks away. In Settings → {app} → Location, switch on \"Precise Location\"."
+msgstr ""
+
+msgctxt "curb.notNow"
+msgid "Not now"
+msgstr ""
+
+msgctxt "curb.openSettings"
+msgid "Open Settings"
+msgstr ""
+
+msgctxt "curb.turnOn"
+msgid "Turn on"
+msgstr ""
+
+msgctxt "curb.savedDefault"
+msgid "Saved — the map opens like this from now on"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "curb.spotShared"
+msgid "Thanks — your spot is shown to {app} drivers nearby"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "curb.whyBody"
+msgid "{app} needs to know where you parked to remind you before street cleaning, warn you about fire hydrants and help you avoid tickets. Without an OBD dongle, {app} suggests where you parked (the street and the side) and you confirm it or set it yourself. With a dongle it's automatic. {app} doesn't keep your location history."
+msgstr ""
+
+msgctxt "curb.whyTitle"
+msgid "Why \"Notice when I park\"?"
+msgstr ""
+
+msgctxt "curb.androidAlwaysTitle"
+msgid "\"Allow all the time\" is needed"
+msgstr ""
+
+msgctxt "curb.androidAlwaysBody"
+msgid "In Settings → Permissions → Location, choose \"Allow all the time\", then turn this on again."
+msgstr ""
+
+msgctxt "curb.iosAlwaysTitle"
+msgid "Location set to \"Always\" is needed"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "curb.iosAlwaysBody"
+msgid "In Settings → {app} → Location, choose \"Always\", then turn this on again."
+msgstr ""
+
+msgctxt "curb.couldNotTurnOn"
+msgid "Could not turn it on"
+msgstr ""
+
+msgctxt "curb.pleaseTryAgain"
+msgid "Please try again."
+msgstr ""
+
+msgctxt "curb.autoDetectTitle"
+msgid "Automatic parking detection"
+msgstr ""
+
+msgctxt "curb.noticeWhenPark"
+msgid "Notice when I park"
+msgstr ""
+
+msgctxt "curb.whyNotice"
+msgid "Why Notice when I park"
+msgstr ""
+
+msgctxt "curb.zoomInCleaning"
+msgid "Zoom in to see street cleaning"
+msgstr ""
+
+msgctxt "curb.zoomInLayers"
+msgid "Zoom in to see the map layers"
+msgstr ""
+
+msgctxt "curb.yourCar"
+msgid "Your car"
+msgstr ""
+
+msgctxt "curb.titleSigns"
+msgid "Where can I park?"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "curb.titleLayers"
+msgid "{count} map layers"
+msgid_plural "{count} map layers"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "curb.titleMap"
+msgid "Map"
+msgstr ""
+
+msgctxt "curb.resetA11y"
+msgid "Reset to your default view"
+msgstr ""
+
+msgctxt "curb.reset"
+msgid "Reset"
+msgstr ""
+
+msgctxt "curb.subSigns"
+msgid "NYC only · tap a curb · a helper — always check the posted signs"
+msgstr ""
+
+msgctxt "curb.subOneLayer"
+msgid "NYC · tap an icon for details"
+msgstr ""
+
+msgctxt "curb.subAllOff"
+msgid "All layers are off — tap Reset or Layers"
+msgstr ""
+
+msgctxt "curb.legendPark"
+msgid "Park"
+msgstr ""
+
+msgctxt "curb.legendPaid"
+msgid "Paid"
+msgstr ""
+
+msgctxt "curb.legendSoon"
+msgid "Soon no"
+msgstr ""
+
+msgctxt "curb.legendNo"
+msgid "No parking"
+msgstr ""
+
+msgctxt "curb.legendHydrant"
+msgid "Hydrant"
+msgstr ""
+
+msgctxt "curb.legendHydrantZoom"
+msgid "Hydrants: zoom in"
+msgstr ""
+
+msgctxt "curb.centerOnMe"
+msgid "Center on me"
+msgstr ""
+
+msgctxt "curb.reloadMap"
+msgid "Reload the map"
+msgstr ""
+
+msgctxt "curb.mapLayers"
+msgid "Map layers"
+msgstr ""
+
+msgctxt "curb.loadingCurbs"
+msgid "Loading curbs…"
+msgstr ""
+
+msgctxt "curb.someFailed"
+msgid "Some streets didn't load · "
+msgstr ""
+
+msgctxt "curb.retry"
+msgid "Retry"
+msgstr ""
+
+msgctxt "curb.locationOff"
+msgid "The map works without your location."
+msgstr ""
+
+msgctxt "curb.outsidePlacing"
+msgid "Outside NYC — no street-cleaning data here"
+msgstr ""
+
+msgctxt "curb.outside"
+msgid "Reachy Curb doesn't cover this area yet"
+msgstr ""
+
+msgctxt "curb.movePin"
+msgid "Move your car pin"
+msgstr ""
+
+msgctxt "curb.whereCar"
+msgid "Where's your car?"
+msgstr ""
+
+#. Keep as they are: {side} {street}
+msgctxt "curb.aimLine"
+msgid "{street} · {side}"
+msgstr ""
+
+#. Keep as they are: {label} {side} {street}
+msgctxt "curb.aimLineCleaning"
+msgid "{street} · {side} · cleaning {label}"
+msgstr ""
+
+msgctxt "curb.finding"
+msgid "Finding your location…"
+msgstr ""
+
+msgctxt "curb.slideMap"
+msgid "Slide the map until the pin sits on a coloured curb line"
+msgstr ""
+
+msgctxt "curb.noDataHere"
+msgid "No street-cleaning data here — the spot is saved as it is"
+msgstr ""
+
+#. Keep as they are: {meters}
+msgctxt "curb.gpsAccuracy"
+msgid "GPS accurate to about ±{meters} m — getting a better fix. If the pin isn't on your car, slide the map."
+msgstr ""
+
+msgctxt "curb.parkHere"
+msgid "Park here"
+msgstr ""
+
+#. Keep as they are: {from} {side} {street} {to}
+msgctxt "curb.parkedLine"
+msgid "{street} · {side} · between {from} and {to}"
+msgstr ""
+
+msgctxt "curb.noCurbRules"
+msgid "No curb rules found at this spot"
+msgstr ""
+
+msgctxt "curb.hydrantWarning"
+msgid "Within 15 ft of a fire hydrant — move your car."
+msgstr ""
+
+msgctxt "curb.noCleaningHere"
+msgid "No street cleaning this week here."
+msgstr ""
+
+msgctxt "curb.banOnBlock"
+msgid "Signs on this block say No standing or No stopping anytime — read the posted sign where you are."
+msgstr ""
+
+msgctxt "curb.cleaningNowMove"
+msgid "Street cleaning is happening now — move your car."
+msgstr ""
+
+#. Keep as they are: {when}
+msgctxt "curb.remindBefore"
+msgid "{when} · we'll remind you 1 h and 15 min before."
+msgstr ""
+
+msgctxt "curb.wrongSpot"
+msgid "Wrong spot? Tap Move the pin, then press and hold the pin and drag it — it snaps onto the curb."
+msgstr ""
+
+msgctxt "curb.adjust"
+msgid "Move the pin"
+msgstr ""
+
+msgctxt "curb.movedCar"
+msgid "I moved my car"
+msgstr ""
+
+msgctxt "curb.askHere"
+msgid "Did you park here?"
+msgstr ""
+
+#. Keep as they are: {street}
+msgctxt "curb.askOn"
+msgid "Did you park on {street}?"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "curb.stoppedDriving"
+msgid "You stopped driving {count} min ago."
+msgid_plural "You stopped driving {count} min ago."
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "curb.yesParked"
+msgid "Yes, I parked"
+msgstr ""
+
+msgctxt "curb.offerTitle"
+msgid "Never get a street-cleaning ticket"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "curb.offerBody"
+msgid "{app} notices when you park and reminds you to move your car before street cleaning."
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "curb.liveA11y"
+msgid "Live Parking: {count} spots"
+msgid_plural "Live Parking: {count} spots"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "curb.liveTitle"
+msgid "Live Parking"
+msgstr ""
+
+msgctxt "curb.liveMinimize"
+msgid "Minimize Live Parking"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "curb.roomA11y"
+msgid "Room for about {count} car"
+msgid_plural "Room for about {count} cars"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Keep as they are: {count}
+msgctxt "curb.liveNear"
+msgid "{count} near you"
+msgid_plural "{count} near you"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "curb.liveNone"
+msgid "none nearby yet"
+msgstr ""
+
+#. Keep as they are: {min}
+msgctxt "curb.liveWindow"
+msgid "{min} min"
+msgstr ""
+
+msgctxt "curb.liveWindowHour"
+msgid "1 h"
+msgstr ""
+
+#. Keep as they are: {min}
+msgctxt "curb.liveWindowA11y"
+msgid "Show spots freed in the last {min} minutes"
+msgstr ""
+
+msgctxt "curb.liveWindowHourA11y"
+msgid "Show spots freed in the last hour"
+msgstr ""
+
+#. Keep as they are: {min}
+msgctxt "curb.liveSuggestBusy"
+msgid "Busy here — try {min} min"
+msgstr ""
+
+#. Keep as they are: {min}
+msgctxt "curb.liveSuggestQuiet"
+msgid "Quiet here — try {min} min"
+msgstr ""
+
+msgctxt "curb.findCar"
+msgid "Find my car"
+msgstr ""
+
+msgctxt "curb.parkedHere"
+msgid "I parked here"
+msgstr ""
+
+#. Keep as they are: {from} {side} {to}
+msgctxt "curb.sideBetween"
+msgid "{side} · between {from} and {to}"
+msgstr ""
+
+msgctxt "curb.noSigns"
+msgid "No parking signs on this stretch"
+msgstr ""
+
+#. Keep as they are: {rules} {side}
+msgctxt "curb.otherSideLine"
+msgid "Across the street ({side}): {rules}"
+msgstr ""
+
+msgctxt "curb.otherSide"
+msgid "Other side"
+msgstr ""
+
+msgctxt "curb.noCleaning"
+msgid "no street cleaning"
+msgstr ""
+
+msgctxt "curb.signsNote"
+msgid "From NYC DOT sign records. Alternate-side parking can be suspended on holidays and snow days — always check the posted sign."
+msgstr ""
+
+msgctxt "curb.hydrantNoParking"
+msgid "No parking within 15 feet"
+msgstr ""
+
+msgctxt "curb.hydrantAnyTime"
+msgid "Any day, any time — even when no sign is posted. 15 feet is about one car length on each side."
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "curb.hydrantDistance"
+msgid "About {count} ft from you."
+msgid_plural "About {count} ft from you."
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "curb.hydrantNote"
+msgid "From NYC DEP hydrant records. A hydrant can be missing from the records — always look at the curb."
+msgstr ""
+
+msgctxt "curb.confirmSlide"
+msgid "Not exactly there? Slide the map under the pin."
+msgstr ""
+
+msgctxt "curb.notParked"
+msgid "Not parked"
+msgstr ""
+
+msgctxt "curb.yesParkHere"
+msgid "Yes, parked here"
+msgstr ""
+
+msgctxt "curb.offStreetPlacing"
+msgid "Off the street: parking lot, garage or driveway. No street cleaning here. On the street? Slide the pin onto the curb."
+msgstr ""
+
+msgctxt "curb.inLotParked"
+msgid "In this parking lot · no street-cleaning reminders"
+msgstr ""
+
+msgctxt "curb.offStreetParked"
+msgid "Off the street (parking lot, garage or driveway) · no street-cleaning reminders"
+msgstr ""
+
+msgctxt "curb.highwayPlacing"
+msgid "This is a highway, not a parking spot. Slide the pin onto a street curb."
+msgstr ""
+
+msgctxt "curb.highwayParked"
+msgid "On a highway, not a parking spot · no street-cleaning reminders"
+msgstr ""
+
+msgctxt "curb.highwayTitle"
+msgid "Not a parking spot"
+msgstr ""
+
+msgctxt "curb.highwayBody"
+msgid "This pin is on a highway or a ramp, where parking is not allowed. If your car is on a street nearby, tap the car and choose Move the pin."
+msgstr ""
+
+msgctxt "curb.holdHint"
+msgid "Your car is saved. To move it, tap the car and choose Adjust."
+msgstr ""
+
+msgctxt "curb.carMoved"
+msgid "Car moved"
+msgstr ""
+
+msgctxt "curb.carCleared"
+msgid "Car spot cleared"
+msgstr ""
+
+msgctxt "curb.undo"
+msgid "Undo"
+msgstr ""
+
+#. Keep as they are: {where}
+msgctxt "curb.movedFrom"
+msgid "Moved from {where}"
+msgstr ""
+
+msgctxt "curb.restore"
+msgid "Restore"
+msgstr ""
+
+msgctxt "curb.prevSpot"
+msgid "the previous spot"
+msgstr ""
+
+#. Keep as they are: {count}
+msgctxt "curb.checkingIn"
+msgid "We'll ask in {count} min, or check the spot now."
+msgid_plural "We'll ask in {count} min, or check the spot now."
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "curb.checkNow"
+msgid "Check spot"
+msgstr ""
+
+msgctxt "curb.movedConfirmTitle"
+msgid "Did you drive away?"
+msgstr ""
+
+msgctxt "curb.movedConfirmBody"
+msgid "Your saved spot will be cleared and shared as free with other drivers nearby."
+msgstr ""
+
+msgctxt "curb.lookStart"
+msgid "Find me a spot"
+msgstr ""
+
+msgctxt "curb.lookStarting"
+msgid "Starting…"
+msgstr ""
+
+msgctxt "curb.lookHint"
+msgid "We'll notify you when a spot frees up near here in the next 30 minutes."
+msgstr ""
+
+#. Keep as they are: {min}
+msgctxt "curb.lookingNear"
+msgid "Looking near here · {min} min"
+msgstr ""
+
+msgctxt "curb.lookStop"
+msgid "Stop"
+msgstr ""
+
+msgctxt "curb.lookOn"
+msgid "We'll ping you when a spot frees up nearby."
+msgstr ""
+
+msgctxt "curb.lookFail"
+msgid "Couldn't start the search. Check your connection and try again."
+msgstr ""
+
+msgctxt "curb.lookFound"
+msgid "A spot just freed here."
+msgstr ""
+
+msgctxt "curb.confirmLocked"
+msgid "Zoom in to check — the pin stays put."
+msgstr ""
+
+msgctxt "curb.moveThePin"
+msgid "Move the pin"
+msgstr ""
+
+#. Keep as they are: {when}
+msgctxt "curb.droveAway"
+msgid "You drove away {when} — reminders are off."
+msgstr ""
+
+msgctxt "curb.stillParkedHere"
+msgid "Still parked here"
+msgstr ""
+
+msgctxt "curb.remindersBack"
+msgid "Reminders are back on."
+msgstr ""
+
+msgctxt "curb.movedConfirmYes"
+msgid "Yes, I drove away"
+msgstr ""
+
+msgctxt "curb.whichCar"
+msgid "Which car are you parking?"
+msgstr ""
+
+msgctxt "curb.parkingAnother"
+msgid "Parking another car?"
+msgstr ""
+
+msgctxt "curb.parkAnotherCar"
+msgid "Park another car"
+msgstr ""
+
+msgctxt "curb.coDriverMoved"
+msgid "This car was moved — its old spot and reminders are off."
+msgstr ""
+
+msgctxt "curb.whichCarBody"
+msgid "Each car keeps its own spot and reminders. Tap the car you are parking now."
+msgstr ""
+
+#. Keep as they are: {where}
+msgctxt "curb.carParkedAt"
+msgid "Parked · {where}"
+msgstr ""
+
+msgctxt "curb.carNotParked"
+msgid "Not parked"
+msgstr ""
+
+#. Keep as they are: {label}
+msgctxt "curb.yourCarNamed"
+msgid "Your car · {label}"
+msgstr ""
+
+msgctxt "curb.moveHint"
+msgid "Move the map — the pin stays in the middle and snaps onto the parking line under it. Tap Done when it is on your spot."
+msgstr ""
+
+msgctxt "curb.done"
+msgid "Done"
+msgstr ""
+
+#. Keep as they are: {ft}
+msgctxt "curb.rec.hydrant"
+msgid "A fire hydrant was {ft} ft from the car when it stopped — within 15 ft is a ticket at any time."
+msgstr ""
+
+msgctxt "curb.rec.driveway"
+msgid "The car stopped at a driveway (curb cut) — blocking it is a ticket."
+msgstr ""
+
+msgctxt "curb.rec.noLane"
+msgid "This street has no parking lane here — the car may be double-parked or in a travel lane."
+msgstr ""
+
+msgctxt "curb.rec.lot"
+msgid "In a parking lot — no street rules apply."
+msgstr ""
+
+#. Keep as they are: {street}
+msgctxt "curb.rec.corner"
+msgid "At a corner — it could also be {street}. Wrong street? Move the pin."
+msgstr ""
+
+#. Keep as they are: {m}
+msgctxt "curb.rec.rough"
+msgid "The GPS was rough here (±{m} m) — check the pin."
+msgstr ""
+
+msgctxt "curb.partOfBlock"
+msgid "on part of the block"
+msgstr ""
+
+msgctxt "curb.thisStretch"
+msgid "The part you tapped"
+msgstr ""
+
+msgctxt "curb.remindSoftLine"
+msgid "Reminders will say \"check the sign\": we are not sure this curb line matches the signs here."
+msgstr ""
+
+msgctxt "curb.remindSoftAuto"
+msgid "Reminders will say \"check the sign\": the spot was saved automatically, so we can't be sure which curb the car is on."
+msgstr ""
+
+msgctxt "curb.thisCurb"
+msgid "This curb"
+msgstr ""
+
+msgctxt "curb.parkedLabel"
+msgid "Parked"
+msgstr ""
+
+msgctxt "curb.legendHint"
+msgid "Shows what the colours mean"
+msgstr ""
+
+msgctxt "curb.movedConfirmBodyDouble"
+msgid "Double-parked for the sweeper? Your spot stays and we remind you when to park back. Drove away? The spot is cleared and shared as free."
+msgstr ""
+
+msgctxt "curb.movedDouble"
+msgid "Double-parked for the sweeper"
+msgstr ""
+
+#. Keep as they are: {count} {time}
+msgctxt "curb.doubleLine"
+msgid "Double-parked · back on the curb by {time}. We'll remind you {count} minutes before."
+msgstr ""
+
+#. Keep as they are: {time}
+msgctxt "curb.doubleSaved"
+msgid "We'll remind you at {time} to park back."
+msgstr ""
+
+msgctxt "curb.mapCredit"
+msgid "Map data from OpenStreetMap"
+msgstr ""
+
+msgctxt "curb.showWhereIAm"
+msgid "Show where I am"
+msgstr ""
+
+msgctxt "curb.liveNeedsLocation"
+msgid "Live Parking shows freed spots around you — allow location to see them."
+msgstr ""
+
+msgctxt "curb.liveShare.needsAdapterTitle"
+msgid "Share your spot when you leave"
+msgstr ""
+
+msgctxt "curb.liveShare.needsAdapter"
+msgid "Spots on Live Parking come from cars with a Reachy OBD adapter — it knows for sure when your car really leaves. You can see freed spots without one."
+msgstr ""
+
+msgctxt "curb.liveShare.connect"
+msgid "Connect your OBD adapter"
+msgstr ""
+
+msgctxt "curb.liveShare.store"
+msgid "Get an adapter"
+msgstr ""
+
+msgctxt "curb.liveShare.pausedLocation"
+msgid "Live Parking is paused — sharing your spot needs location set to Always. You can still see freed spots."
+msgstr ""
+
+msgctxt "curb.liveShare.turnOn"
+msgid "Turn on sharing"
+msgstr ""
+
+msgctxt "curb.liveShare.pausedAdapter"
+msgid "Live Parking is paused — your OBD adapter wasn't connected on your last drive. It picks up again the next time it connects."
+msgstr ""
+
+msgctxt "curb.exactLate"
+msgid "Reminders may arrive late on this phone."
+msgstr ""
+
+msgctxt "curb.exactFix"
+msgid "Allow on-time reminders"
+msgstr ""
+
+msgctxt "alwaysLocation.title"
+msgid "Set location to Always"
+msgstr ""
+
+msgctxt "alwaysLocation.titleAndroid"
+msgid "Set location to Allow all the time"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "alwaysLocation.bodyBefore"
+msgid "For that, {app} needs your location set to "
+msgstr ""
+
+msgctxt "alwaysLocation.bodyBold"
+msgid "Always"
+msgstr ""
+
+msgctxt "alwaysLocation.bodyBoldAndroid"
+msgid "Allow all the time"
+msgstr ""
+
+msgctxt "alwaysLocation.bodyAfter"
+msgid "."
+msgstr ""
+
+msgctxt "alwaysLocation.settingsStep1"
+msgid "Tap Open Settings below"
+msgstr ""
+
+msgctxt "alwaysLocation.settingsStep2"
+msgid "Tap Location"
+msgstr ""
+
+msgctxt "alwaysLocation.settingsStep3"
+msgid "Choose Always"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "alwaysLocation.settingsStep4"
+msgid "Come back to {app}"
+msgstr ""
+
+msgctxt "alwaysLocation.askStep1"
+msgid "Tap Allow location below"
+msgstr ""
+
+msgctxt "alwaysLocation.askStep2"
+msgid "Choose \"Allow While Using App\""
+msgstr ""
+
+msgctxt "alwaysLocation.askStep3"
+msgid "Then choose \"Change to Always Allow\""
+msgstr ""
+
+msgctxt "alwaysLocation.openSettings"
+msgid "Open Settings"
+msgstr ""
+
+msgctxt "alwaysLocation.allowLocation"
+msgid "Allow location"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "alwaysLocation.privacy"
+msgid "Your location stays on your phone. {app} never keeps where you go or your live location."
+msgstr ""
+
+msgctxt "alwaysLocation.androidAsk2"
+msgid "Choose \"Precise\" and \"While using the app\""
+msgstr ""
+
+msgctxt "alwaysLocation.androidAsk3"
+msgid "On the next screen choose \"Allow all the time\""
+msgstr ""
+
+msgctxt "alwaysLocation.androidSettings2"
+msgid "Tap Permissions, then Location"
+msgstr ""
+
+msgctxt "alwaysLocation.androidSettings3"
+msgid "Choose \"Allow all the time\""
+msgstr ""
+
+msgctxt "alwaysLocation.androidSettings4"
+msgid "Turn on \"Use precise location\""
+msgstr ""
+
+msgctxt "alwaysLocation.iosPrecise"
+msgid "Turn on Precise Location"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "alwaysLocation.byDesign"
+msgid "{app} is built with Privacy by Design."
+msgstr ""
+
+msgctxt "alwaysLocation.privacyLink"
+msgid "Read our privacy policy"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "alwaysLocation.reason.autoPark"
+msgid "{app} notices when you park and saves the spot by itself, even with the app closed."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "alwaysLocation.reason.liveShare"
+msgid "When your car leaves its spot, {app} shares the freed spot with drivers nearby — without you opening the app."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "alwaysLocation.reason.beacon"
+msgid "Your car beacon tells {app} when you get in and out of your car, even with the app closed."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "alwaysLocation.reason.obdDrive"
+msgid "Your OBD adapter tells {app} when the drive starts, so the spot is saved where the car stops."
+msgstr ""
+
+msgctxt "alwaysLocation.notNow"
+msgid "Not now"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "alwaysLocation.offTitle"
+msgid "Location is off for {app}"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "alwaysLocation.offBody"
+msgid "Turn it on in Settings → {app} → Location, then come back."
+msgstr ""
+
+msgctxt "alwaysLocation.turnedOn"
+msgid "I've turned it on"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "alwaysLocation.stillOff"
+msgid "Still not set to Always. In Settings → {app} → Location, choose Always, then come back."
+msgstr ""
+
+msgctxt "alwaysLocation.stillOffAndroid"
+msgid "Still not set to Allow all the time. In Settings → Permissions → Location, choose \"Allow all the time\", then come back."
+msgstr ""
+
+msgctxt "backgroundDisclosure.title"
+msgid "Use your location in the background"
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "backgroundDisclosure.body"
+msgid "{app} collects location data to notice when you stop driving and park, and to save where your car is — so it can remind you to move it before street cleaning and warn you about fire hydrants. This happens even when the app is closed or not in use."
+msgstr ""
+
+msgctxt "backgroundDisclosure.point1"
+msgid "Only while \"Notice when I park\" is on. Turn it off any time on the map."
+msgstr ""
+
+#. Keep as they are: {app}
+msgctxt "backgroundDisclosure.point2"
+msgid "{app} doesn't keep your location history and never sells or shares your location."
+msgstr ""
+
+msgctxt "backgroundDisclosure.point3"
+msgid "While it's on, Android shows a small \"Watching for parking\" notification."
+msgstr ""
+
+msgctxt "backgroundDisclosure.nextScreens"
+msgid "On the next screens, allow location and choose “Allow all the time”."
+msgstr ""
+
+msgctxt "backgroundDisclosure.noThanks"
+msgid "No thanks"
+msgstr ""

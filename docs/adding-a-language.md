@@ -45,7 +45,7 @@ added only when two variants really differ.
 ## 4. Testing
 
 When the core areas (steps 2.1–2.4) are translated and reviewed, the core team sets the status to **testing**. From the
-next morning, the language appears in the **Reachy test app** (More → Language). Testers, ideally including you, use it
+next test build, the language appears in the **Reachy test app** (More → Language). Testers, ideally including you, use it
 on a real phone and report wrong texts with the
 [translation error](../../../issues/new?template=translation-error.yml) form.
 
