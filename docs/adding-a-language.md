@@ -3,7 +3,7 @@
 Bringing a language to Reachy takes four steps, and you're never alone at any of them.
 
 ```
-request ──► set-up (core team, ~2 days) ──► translate + review ──► testing ──► live
+request ──► set-up (core team, ~2 days) ──► translate + review ──► active ──► live at 70 %
  you          you get a ready file            you + reviewers        testers      everyone
 ```
 
@@ -42,23 +42,15 @@ added only when two variants really differ.
 3. **Pull requests of about 100–300 texts**, one area at a time. They're easier to review.
 4. Follow the [translation guide](translation-guide.md) and [CONTRIBUTING.md](../CONTRIBUTING.md).
 
-## 4. Testing
+## 4. Testing and going live
 
-When the core areas (steps 2.1–2.4) are translated and reviewed, the core team sets the status to **testing**. From the
-next test build, the language appears in the **Reachy test app** (More → Language). Testers, ideally including you, use it
-on a real phone and report wrong texts with the
+Once the language is `active`, it is in the **Reachy test app** (Account → Language) from the next test build. Testers,
+ideally including you, use it on a real phone and report wrong texts with the
 [translation error](../../../issues/new?template=translation-error.yml) form.
 
-## From testing to live
-
-The core team sets **live** when:
-- at least **90 %** of texts are translated and reviewed (the rest show in English);
-- all sensitive texts are translated and approved by two native speakers;
-- someone has used the language in the test app for **at least a week** and the open errors are fixed;
-- the language has an active maintainer.
-
-A live language reaches everyone with the next App Store / Google Play release. If it falls below these limits for a long
-time, it can go back to testing. We'll talk to the maintainer first.
+Everyone else sees it **grey, "Coming soon"** until **70 %** of its texts are checked (`liveAt` in `languages.json`). Then
+it goes live by itself with the next App Store / Google Play release; texts still unchecked show in English. Nobody sets
+"live" by hand.
 
 ## Plural rules
 
@@ -75,5 +67,5 @@ written in the `.po` header as `Plural-Forms`. The core team sets this up. Examp
 ## Right-to-left languages
 
 Arabic, Hebrew, Persian, Urdu and other right-to-left languages are welcome. The app needs layout work before they can go
-live, so they can be translated and wait in **planned** or **testing** until the app supports them. Say so in your
+live, so they can be translated and wait in **planned** or "Coming soon" until the app supports them. Say so in your
 request and we'll tell you where we are.

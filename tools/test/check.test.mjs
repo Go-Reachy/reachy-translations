@@ -56,8 +56,8 @@ function makeRepo(files) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'reachy-tr-'));
   const all = {
     'languages.json': JSON.stringify({ source: 'en', languages: [
-      { code: 'ru', name: 'Russian', native: 'Русский', status: 'testing', plurals: ['one', 'few', 'many'], pluralForms: RU_FORMS, maintainers: [], reviewers: [] },
-    ] }),
+      { code: 'ru', name: 'Russian', native: 'Русский', short: 'RU', status: 'active', plurals: ['one', 'few', 'many'], pluralForms: RU_FORMS, maintainers: [], reviewers: [] },
+    ], liveAt: 70 }),
     'tools/sensitive.json': JSON.stringify({ prefixes: ['terms.'] }),
     'source/reachy.pot': POT,
     'languages/ru/reachy.po': GOOD_RU,
@@ -150,7 +150,7 @@ test('check: wrong Plural-Forms header or Language fails', () => {
 
 test('check: an unregistered language folder fails; languages.json is validated', () => {
   assert.match(messages(checkRepo(makeRepo({ 'languages/xx/reachy.po': GOOD_RU }))), /not in languages\.json/);
-  const bad = JSON.stringify({ languages: [{ code: 'Russian', name: 'R', native: 'R', status: 'done', plurals: ['one'], pluralForms: RU_FORMS, maintainers: [], reviewers: [] }] });
+  const bad = JSON.stringify({ languages: [{ code: 'Russian', name: 'R', native: 'R', short: 'R', status: 'done', plurals: ['one'], pluralForms: RU_FORMS, maintainers: [], reviewers: [] }] });
   const m = messages(checkRepo(makeRepo({ 'languages.json': bad, 'languages/ru/reachy.po': null })));
   assert.match(m, /code must look like/);
   assert.match(m, /status must be/);
@@ -203,7 +203,7 @@ test('stats: counts translated and needs-review against the template; README tab
   const rows = collectStats(makeRepo({}));
   assert.deepEqual(rows.map((r) => [r.code, r.total, r.translated, r.fuzzy, r.percent]), [['ru', 4, 3, 1, 75]]);
   const table = renderTable(rows);
-  assert.match(table, /\| Русский \| `ru` \| testing \| 75 % \(3 \/ 4\) \| 1 \| English \| \*looking for a maintainer\* \|/);
+  assert.match(table, /\| Русский \| `ru` \| 75 % \(3 \/ 4\) \| 1 \| \*\*Live\*\* \| \*looking for a maintainer\* \|/);
   const readme = 'intro\n<!-- languages:start — generated -->\nOLD\n<!-- languages:end -->\nend';
   const out = updateReadme(readme, table);
   assert.ok(out.startsWith('intro\n<!-- languages:start — generated -->\n| Language'));
@@ -222,23 +222,25 @@ test('reader: translator comments are kept (the "# ai" line marks an AI draft)',
 test('stats: AI drafts are counted apart from other needs-review texts; the README shows them', () => {
   const rows = collectStats(makeRepo({ 'languages/ru/reachy.po': AI_RU(GOOD_RU) }));
   assert.deepEqual(rows.map((r) => [r.code, r.translated, r.fuzzy, r.ai]), [['ru', 3, 1, 1]]);
-  assert.match(renderTable(rows), /\| Русский \| `ru` \| testing \| 75 % \(3 \/ 4\) \| 1 \(1 AI\) \| English \|/);
+  assert.match(renderTable(rows), /\| Русский \| `ru` \| 75 % \(3 \/ 4\) \| 1 \(1 AI\) \| \*\*Live\*\* \|/);
 });
 
-test('check: fallback is optional, and only "english" or "ai"', () => {
-  const lang = (fallback) => JSON.stringify({ languages: [{ code: 'ru', name: 'Russian', native: 'Русский', status: 'testing', plurals: ['one', 'few', 'many'], pluralForms: RU_FORMS, maintainers: [], reviewers: [], fallback }] });
-  assert.equal(checkRepo(makeRepo({ 'languages.json': lang('ai') })).errors.length, 0);
-  assert.match(messages(checkRepo(makeRepo({ 'languages.json': lang('google') }))), /fallback must be "english" or "ai"/);
+// ── CI-145: one rule for every language — live at liveAt % checked (Oto 2026-12-09) ──
+const LANG = (extra) => JSON.stringify({ liveAt: 70, languages: [{ code: 'ru', name: 'Russian', native: 'Русский', short: 'RU', status: 'active', plurals: ['one', 'few', 'many'], pluralForms: RU_FORMS, maintainers: [], reviewers: [], ...extra }] });
+
+test('stats: live at liveAt % checked, coming soon below; the README says which', () => {
+  const live = collectStats(makeRepo({}));
+  assert.deepEqual(live.map((r) => [r.percent, r.live]), [[75, true]]);
+  const soon = collectStats(makeRepo({ 'languages.json': JSON.stringify({ ...JSON.parse(LANG({})), liveAt: 80 }) }));
+  assert.deepEqual(soon.map((r) => [r.percent, r.live]), [[75, false]]);
+  assert.match(renderTable(soon), /Coming soon \(needs 80 %\)/);
 });
 
-// ── CI-145 step 1 of 2: the checker accepts the new language fields next to the old ones ──
-test('check (step 1): new fields accepted — active, short, liveAt; the old shape still passes; bad values refused', () => {
-  const L = (extra, top = {}) => JSON.stringify({ ...top, languages: [{ code: 'ru', name: 'Russian', native: 'Русский', status: 'testing', plurals: ['one', 'few', 'many'], pluralForms: RU_FORMS, maintainers: [], reviewers: [], ...extra }] });
-  assert.equal(checkRepo(makeRepo({ 'languages.json': L({}) })).errors.length, 0);
-  assert.equal(checkRepo(makeRepo({ 'languages.json': L({ status: 'active', short: 'RU', icon: 'globe' }, { liveAt: 70 }) })).errors.length, 0);
-  assert.match(messages(checkRepo(makeRepo({ 'languages.json': L({ short: '' }) }))), /"short" must be/);
-  assert.match(messages(checkRepo(makeRepo({ 'languages.json': L({ short: 'RUSSIAN' }) }))), /"short" must be/);
-  assert.match(messages(checkRepo(makeRepo({ 'languages.json': L({}, { liveAt: 0 }) }))), /liveAt must be/);
-  assert.match(messages(checkRepo(makeRepo({ 'languages.json': L({}, { liveAt: 70.5 }) }))), /liveAt must be/);
-  assert.match(messages(checkRepo(makeRepo({ 'languages.json': L({ status: 'done' }) }))), /status must be/);
+test('check: every language has a short name; fallback and the old statuses are refused; liveAt is 1–100', () => {
+  assert.equal(checkRepo(makeRepo({ 'languages.json': LANG({ icon: 'globe' }) })).errors.length, 0);
+  assert.match(messages(checkRepo(makeRepo({ 'languages.json': LANG({ short: '' }) }))), /needs a "short" name/);
+  assert.match(messages(checkRepo(makeRepo({ 'languages.json': LANG({ fallback: 'ai' }) }))), /fallback was removed/);
+  assert.match(messages(checkRepo(makeRepo({ 'languages.json': LANG({ status: 'live' }) }))), /status must be planned or active/);
+  assert.match(messages(checkRepo(makeRepo({ 'languages.json': JSON.stringify({ ...JSON.parse(LANG({})), liveAt: 0 }) }))), /liveAt must be/);
 });
+

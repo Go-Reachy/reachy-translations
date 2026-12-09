@@ -42,25 +42,18 @@ The next **test build** carries the new texts. Everyone else gets them with the 
 release on the App Store and Google Play**. Every public version of the app is reviewed by Apple and Google first, so
 the app never downloads texts by itself.
 
-## When a text isn't checked yet: English or the AI draft
+## When a language goes live — one rule for every language
 
-For any single text that has no checked translation, `languages.json` decides per language (`"fallback"`):
-- `"english"`: the app shows the **English**. People see a few English sentences, never an unchecked translation.
-  This is the setting for every language with active volunteers.
-- `"ai"`: the app shows the **AI draft** where nobody has checked the text yet (still never a draft made for older English).
-  A plan B for languages nobody translates yet, so their speakers get their language rather than English.
+- When at least **70 %** of a language's texts are checked by a native speaker (`liveAt` in `languages.json`), the
+  language is **live**: everyone can pick it in the app.
+- Below that, the app lists it **grey, "Coming soon"**: people see it is on its way, but can't pick it yet.
+- In a live language, a text nobody checked yet shows **English**. People never see an unchecked translation.
+- The **test app** lets testers pick every language, and shows the AI drafts, so they can try a language before it's
+  finished and report what's wrong.
+- The progress table in the [README](../README.md#languages) shows each language's % and whether it's live. It updates after
+  every merged pull request; the app counts again when it takes the new texts.
 
-The **test app** always shows AI drafts, so testers can try a language before it's finished and report what's wrong.
-
-## Statuses
-
-| Status | Who sees it |
-|---|---|
-| `planned` | Nobody. The language is being set up or translated |
-| `testing` | The Reachy test group, in More → Language |
-| `live` | Everyone with the app version that contains it |
-
-See [Adding a language](adding-a-language.md#from-testing-to-live) for when a language moves on.
+`status` in `languages.json` is only `planned` (not in the app yet) or `active`. Live or "Coming soon" is counted, never set by hand.
 
 ## Files
 

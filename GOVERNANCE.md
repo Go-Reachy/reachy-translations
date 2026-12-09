@@ -44,8 +44,8 @@ that passes the checks.
 - **Glossary changes:** a pull request to `glossary/<code>.md`, reviewed by a maintainer of that language and approved by a
   repository owner.
 - **Brand, legal, privacy and safety wording:** the repository owners has the final say in every language.
-- **Language status** (`planned → testing → live`): set by the repository owners, see
-  [Adding a language](docs/adding-a-language.md#from-testing-to-live).
+- **Language status** (`planned → active`): set by the repository owners. **Live** is counted, not set: 70 % of texts
+  checked (`liveAt`), see [How it works](docs/how-it-works.md#when-a-language-goes-live--one-rule-for-every-language).
 - **Process and tools:** proposed in an issue, decided by the core team.
 
 ## Staying active
