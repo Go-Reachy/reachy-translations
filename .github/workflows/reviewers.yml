@@ -1,0 +1,39 @@
+name: Ask reviewers
+
+# Asks the maintainers and reviewers listed in languages.json to review every pull request for their language.
+# Uses pull_request_target with the built-in token and NEVER checks out the pull request's code: it only reads the
+# list of changed file names and the base branch's languages.json.
+on:
+  pull_request_target:
+    types: [opened, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  ask:
+    name: Ask the language's reviewers
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - name: Request reviews
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          codes=$(gh api "repos/$REPO/pulls/$PR/files" --paginate --jq '.[].filename' \
+            | sed -nE 's#^(languages/([^/]+)/reachy\.po|glossary/([^/.]+)\.md)$#\2\3#p' | sort -u)
+          [ -z "$codes" ] && { echo "no language files changed"; exit 0; }
+          people=$(jq -r --arg codes "$codes" --arg author "$AUTHOR" '
+            ($codes | split("\n")) as $c | [.languages[] | select(.code as $x | $c | index($x)) | .maintainers[], .reviewers[]]
+            | unique | map(select(. != $author)) | .[]' languages.json)
+          [ -z "$people" ] && { echo "no listed reviewers for: $codes"; exit 0; }
+          args=(); for p in $people; do args+=(-f "reviewers[]=$p"); done
+          gh api -X POST "repos/$REPO/pulls/$PR/requested_reviewers" "${args[@]}" >/dev/null && echo "asked: $people"

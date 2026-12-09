@@ -1,0 +1,36 @@
+{
+  "$comment": "Languages of the Reachy app. Edited by the repository owners (see GOVERNANCE.md). plurals = the CLDR categories in msgstr[n] order; pluralForms = the .po header line.",
+  "source": "en",
+  "languages": [
+    {
+      "code": "es",
+      "name": "Spanish",
+      "native": "Español",
+      "status": "planned",
+      "plurals": ["one", "many", "other"],
+      "pluralForms": "nplurals=3; plural=(n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2);",
+      "maintainers": [],
+      "reviewers": []
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "native": "Русский",
+      "status": "planned",
+      "plurals": ["one", "few", "many"],
+      "pluralForms": "nplurals=3; plural=(n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2);",
+      "maintainers": [],
+      "reviewers": []
+    },
+    {
+      "code": "ka",
+      "name": "Georgian",
+      "native": "ქართული",
+      "status": "planned",
+      "plurals": ["one", "other"],
+      "pluralForms": "nplurals=2; plural=(n != 1);",
+      "maintainers": [],
+      "reviewers": []
+    }
+  ]
+}

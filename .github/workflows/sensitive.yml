@@ -1,0 +1,68 @@
+name: Sensitive texts
+
+# Terms, privacy, payments, account deletion and messages between people (tools/sensitive.json, docs/review-guide.md)
+# need an approval from a native-speaker reviewer or maintainer listed in languages.json (not the author). The repository
+# owner's approval, needed for EVERY pull request, is enforced by branch protection + CODEOWNERS, not here.
+# This check stays red until the native speaker has approved. It runs again on every review.
+on:
+  pull_request:
+  pull_request_review:
+    types: [submitted, dismissed]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: sensitive-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  approvals:
+    name: Sensitive texts approved
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: pr
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/checkout@v4
+        with:
+          path: base
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Which sensitive texts changed
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: node base/tools/check.mjs --root pr --base "$BASE_SHA" --allow-any-path --sensitive-out sensitive.json || true
+
+      - name: Count approvals
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          count=$(jq 'length' sensitive.json 2>/dev/null || echo 0)
+          if [ "$count" = "0" ]; then echo "✓ no sensitive texts changed"; exit 0; fi
+          echo "🔒 $count sensitive text(s) changed:"; jq -r '.[]' sensitive.json | head -50
+          # Reviewers are read from the BASE branch's languages.json, so a pull request can't add itself.
+          trusted=$(jq -c '[.languages[] | .maintainers[], .reviewers[]] | unique' base/languages.json)
+          latest=$(gh api "repos/$REPO/pulls/$PR/reviews" --paginate | jq -s --arg author "$AUTHOR" '
+            add | map(select(.user.login != $author)) | group_by(.user.login) | map(last) | map(select(.state == "APPROVED"))')
+          natives=$(echo "$latest" | jq --argjson trusted "$trusted" '[.[] | select(.user.login as $u | $trusted | index($u))] | length')
+          echo "native-speaker reviewer approvals: $natives (the owner's approval is required separately by branch protection)"
+          if [ "$natives" -lt 1 ]; then
+            echo "::error::$count sensitive text(s) changed; a native-speaker reviewer listed in languages.json must approve"
+            exit 1
+          fi
+          echo "✓ a native speaker approved"

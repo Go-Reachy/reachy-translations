@@ -1,0 +1,20 @@
+{
+  "$comment": "Texts whose ids start with one of these prefixes need an approval from a listed native-speaker reviewer and from a repository owner (docs/review-guide.md). Edited by the repository owners.",
+  "prefixes": [
+    "terms.",
+    "privacyPage.",
+    "myData.",
+    "account.delete",
+    "alwaysLocation.",
+    "backgroundDisclosure.",
+    "store.",
+    "premium.",
+    "wallet.",
+    "tips.",
+    "cityPay.",
+    "reacher.",
+    "reacher311.",
+    "reacherWait.",
+    "respond."
+  ]
+}

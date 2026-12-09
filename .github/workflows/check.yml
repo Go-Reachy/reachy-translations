@@ -1,0 +1,58 @@
+name: Check
+
+# Runs on every pull request and on main. The checker comes from the BASE branch, so a pull request
+# can't weaken the checks it is judged by.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  translations:
+    name: Translations
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Get the pull request's files
+        uses: actions/checkout@v4
+        with:
+          path: pr
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Get the checker from the base branch
+        uses: actions/checkout@v4
+        with:
+          path: base
+          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Tool tests
+        working-directory: base
+        run: npm test
+
+      - name: Check translations
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          ASSOCIATION: ${{ github.event.pull_request.author_association }}
+        run: |
+          args=(--root pr)
+          if [ -n "$BASE_SHA" ]; then
+            args+=(--base "$BASE_SHA" --sensitive-out sensitive.json)
+            case "$ASSOCIATION" in OWNER|MEMBER) args+=(--allow-any-path) ;; esac
+          fi
+          node base/tools/check.mjs "${args[@]}"
+
+      - name: Progress
+        run: node pr/tools/stats.mjs >> "$GITHUB_STEP_SUMMARY"

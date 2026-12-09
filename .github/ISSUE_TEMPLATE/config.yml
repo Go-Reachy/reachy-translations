@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problem with the Reachy app (not a translation)
+    url: https://goreachy.com
+    about: Write to support@goreachy.com. This repository is only for texts and translations.
+  - name: Security problem
+    url: https://github.com/Go-Reachy/reachy-translations/blob/main/SECURITY.md
+    about: Please report privately, not in a public issue.

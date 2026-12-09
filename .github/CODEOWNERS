@@ -1,0 +1,4 @@
+# Only the repository owners approve pull requests for merging (GOVERNANCE.md).
+# @Go-Reachy/core must contain ONLY the organization owners. With "Require review from Code Owners" on main,
+# nothing merges without an owner's approval. Volunteers review first; a bot asks them (.github/workflows/reviewers.yml).
+*       @Go-Reachy/core

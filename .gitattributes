@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.po  text eol=lf diff
+*.pot text eol=lf diff linguist-generated=true
+CREDITS.md linguist-generated=true

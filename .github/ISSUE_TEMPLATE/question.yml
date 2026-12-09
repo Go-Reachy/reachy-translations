@@ -1,0 +1,15 @@
+name: Question or unclear English
+description: Ask what a text means, or report a mistake in the English
+labels: ["question"]
+body:
+  - type: input
+    id: id
+    attributes:
+      label: Text id (msgctxt)
+      placeholder: "dashboard.waiting"
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true

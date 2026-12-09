@@ -1,0 +1,59 @@
+name: New language
+description: Bring a new language to the Reachy app
+title: "New language: <language>"
+labels: ["new-language"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Read [Adding a language](https://github.com/Go-Reachy/reachy-translations/blob/main/docs/adding-a-language.md) first. It takes two minutes.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: Name in English and in the language itself, with the variant if it matters.
+      placeholder: "Polish / Polski"
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Code (if you know it)
+      placeholder: "pl, pt-BR, zh-Hans"
+  - type: dropdown
+    id: native
+    attributes:
+      label: Are you a native speaker?
+      options:
+        - "Yes"
+        - "No, but I know a native speaker who will review"
+    validations:
+      required: true
+  - type: dropdown
+    id: maintainer
+    attributes:
+      label: Can you be this language's first maintainer?
+      description: Review others' work and keep the glossary. See GOVERNANCE.md.
+      options:
+        - "Yes"
+        - "Maybe later. I'd like to translate first"
+        - "No, I'd only translate"
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: Time you can give, roughly
+      placeholder: "3 hours a week"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Right-to-left script, regional variants, other people who'd help…
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Code of conduct
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/Go-Reachy/reachy-translations/blob/main/CODE_OF_CONDUCT.md)
+          required: true
