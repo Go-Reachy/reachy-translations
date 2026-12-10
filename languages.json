@@ -1,13 +1,14 @@
 {
-  "$comment": "Languages of the Reachy app. Edited by the repository owners (see GOVERNANCE.md). plurals = the CLDR categories in msgstr[n] order; pluralForms = the .po header line. fallback = what the app shows for a text nobody checked yet: \"english\" (default) or \"ai\" (the AI draft — plan B for a language without volunteers).",
+  "$comment": "Languages of the Reachy app. Edited by the repository owners (see GOVERNANCE.md). liveAt = the % of texts a native speaker checked that makes a language live in the app (one rule for every language); below it the app shows the language grey, \"Coming soon\". A text nobody checked yet shows English. status: planned (not in the app yet) or active. short = a short name for tight spaces. plurals = the CLDR categories in msgstr[n] order; pluralForms = the .po header line.",
   "source": "en",
+  "liveAt": 70,
   "languages": [
     {
       "code": "es",
       "name": "Spanish",
       "native": "Español",
-      "status": "testing",
-      "fallback": "ai",
+      "short": "ES",
+      "status": "active",
       "plurals": [
         "one",
         "many",
@@ -21,8 +22,8 @@
       "code": "ru",
       "name": "Russian",
       "native": "Русский",
-      "status": "testing",
-      "fallback": "english",
+      "short": "RU",
+      "status": "active",
       "plurals": [
         "one",
         "few",
@@ -36,8 +37,8 @@
       "code": "ka",
       "name": "Georgian",
       "native": "ქართული",
-      "status": "testing",
-      "fallback": "ai",
+      "short": "KA",
+      "status": "active",
       "plurals": [
         "one",
         "other"
