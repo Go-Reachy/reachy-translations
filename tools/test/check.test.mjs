@@ -230,3 +230,15 @@ test('check: fallback is optional, and only "english" or "ai"', () => {
   assert.equal(checkRepo(makeRepo({ 'languages.json': lang('ai') })).errors.length, 0);
   assert.match(messages(checkRepo(makeRepo({ 'languages.json': lang('google') }))), /fallback must be "english" or "ai"/);
 });
+
+// ── CI-145 step 1 of 2: the checker accepts the new language fields next to the old ones ──
+test('check (step 1): new fields accepted — active, short, liveAt; the old shape still passes; bad values refused', () => {
+  const L = (extra, top = {}) => JSON.stringify({ ...top, languages: [{ code: 'ru', name: 'Russian', native: 'Русский', status: 'testing', plurals: ['one', 'few', 'many'], pluralForms: RU_FORMS, maintainers: [], reviewers: [], ...extra }] });
+  assert.equal(checkRepo(makeRepo({ 'languages.json': L({}) })).errors.length, 0);
+  assert.equal(checkRepo(makeRepo({ 'languages.json': L({ status: 'active', short: 'RU', icon: 'globe' }, { liveAt: 70 }) })).errors.length, 0);
+  assert.match(messages(checkRepo(makeRepo({ 'languages.json': L({ short: '' }) }))), /"short" must be/);
+  assert.match(messages(checkRepo(makeRepo({ 'languages.json': L({ short: 'RUSSIAN' }) }))), /"short" must be/);
+  assert.match(messages(checkRepo(makeRepo({ 'languages.json': L({}, { liveAt: 0 }) }))), /liveAt must be/);
+  assert.match(messages(checkRepo(makeRepo({ 'languages.json': L({}, { liveAt: 70.5 }) }))), /liveAt must be/);
+  assert.match(messages(checkRepo(makeRepo({ 'languages.json': L({ status: 'done' }) }))), /status must be/);
+});
