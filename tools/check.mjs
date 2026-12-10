@@ -16,7 +16,9 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { parsePo, isTranslated, nplurals } from './po.mjs';
 
-const STATUSES = new Set(['planned', 'testing', 'live']);
+// CI-145 step 1 of 2: 'active' (live / coming soon counted from the checked texts) is accepted next to the old
+// 'testing' / 'live', so languages.json can switch in step 2 while main's checker judges it. Step 2 drops the old ones.
+const STATUSES = new Set(['planned', 'testing', 'live', 'active']);
 const CODE_RE = /^[a-z]{2,3}(-[A-Z][a-z]{3})?(-[A-Z]{2}|-\d{3})?$/;
 const PLACEHOLDER_RE = /\{([A-Za-z0-9_]+)\}/g;
 const LINK_RE = /(https?:\/\/|www\.|[\w.+-]+@[\w-]+\.[\w.]+)/i;
@@ -45,6 +47,7 @@ export function checkRepo(root, opts = {}) {
   try {
     const j = readJson(path.join(root, langFile));
     if (!Array.isArray(j.languages)) throw new Error('"languages" must be a list');
+    if (j.liveAt !== undefined && !(Number.isInteger(j.liveAt) && j.liveAt >= 1 && j.liveAt <= 100)) err(langFile, 0, 'liveAt must be a whole number from 1 to 100 (the % of checked texts that makes a language live)');
     const seen = new Set();
     for (const l of j.languages) {
       const where = `language "${l.code ?? '?'}"`;
@@ -52,7 +55,9 @@ export function checkRepo(root, opts = {}) {
       if (seen.has(l.code)) err(langFile, 0, `${where}: listed twice`);
       seen.add(l.code);
       if (!l.name || !l.native) err(langFile, 0, `${where}: needs "name" and "native"`);
-      if (!STATUSES.has(l.status)) err(langFile, 0, `${where}: status must be planned, testing or live`);
+      if (!STATUSES.has(l.status)) err(langFile, 0, `${where}: status must be planned or active (testing / live still accepted until step 2)`);
+      if (l.short !== undefined && (typeof l.short !== 'string' || !l.short.trim() || l.short.length > 6)) err(langFile, 0, `${where}: "short" must be 1–6 characters, e.g. "RU"`);
+      if (l.icon !== undefined && typeof l.icon !== 'string') err(langFile, 0, `${where}: icon must be a name (text)`);
       if (!Array.isArray(l.plurals) || !l.plurals.length) err(langFile, 0, `${where}: needs "plurals" (CLDR categories)`);
       else if (nplurals(l.pluralForms) !== l.plurals.length) err(langFile, 0, `${where}: pluralForms says ${nplurals(l.pluralForms)} forms, plurals lists ${l.plurals.length}`);
       if (!Array.isArray(l.maintainers) || !Array.isArray(l.reviewers)) err(langFile, 0, `${where}: needs "maintainers" and "reviewers" lists`);
